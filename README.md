@@ -1,6 +1,6 @@
 # Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment
 
-[Models and exemplars](https://huggingface.co/lemonweed6312/spot-spell-score) · [Features and annotations](https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features)
+[Project page](https://happy-new-bears.github.io/spot-spell-score/) · [Models and exemplars](https://huggingface.co/lemonweed6312/spot-spell-score) · [Features and annotations](https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features)
 
 The pipeline takes pre-extracted visual, optical-flow, and skeleton features as input. **Spot** predicts temporal intervals and three coarse categories: jump, spin, and sequence. **Spell** retrieves exact element names from 205 classes. **Score** predicts execution grades and element scores, then sums element scores into the program Technical Element Score (TES).
 

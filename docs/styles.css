@@ -372,10 +372,10 @@ p { margin: 0; }
 .step.score { --c: var(--score); --c-edge: var(--score-edge); --c-tint: var(--score-tint); }
 .step:hover { box-shadow: 0 0 0 2px var(--edge) inset; }
 .step[aria-pressed="true"] { background: var(--surface); box-shadow: 0 0 0 3px var(--c) inset, 0 5px 0 var(--c-edge); transform: translateY(-3px); }
-.step h3 { display: flex; align-items: center; gap: 10px; }
-.step h3 i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
-.step p { margin-top: 10px; color: var(--ink-2); }
-.step .out { margin-top: 14px; font-size: var(--t-small); font-weight: 800; color: var(--muted); }
+/* One size per card: the stage name leads its own sentence. */
+.step p { color: var(--ink-2); }
+.step p b { color: var(--ink); font-weight: 800; }
+.step p i { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 50%; background: var(--c); }
 .fig { margin: 48px 0 0; }
 .fig button { display: block; width: 100%; padding: 16px; border: 0; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 2px var(--line) inset; cursor: zoom-in; }
 .section.alt .fig button { background: var(--ice); box-shadow: none; }

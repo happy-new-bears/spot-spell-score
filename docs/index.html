@@ -11,11 +11,11 @@
   <meta property="og:description" content="Rule-Aligned Fine-Grained Figure Skating Assessment">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://happy-new-bears.github.io/spot-spell-score/assets/images/judging-pipeline.webp">
-  <link rel="icon" href="assets/favicon.svg?v=202612092347" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=202612092349" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/fredoka-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/nunito-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=202612092347">
-  <script src="app.js?v=202612092347" defer></script>
+  <link rel="stylesheet" href="styles.css?v=202612092349">
+  <script src="app.js?v=202612092349" defer></script>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -97,9 +97,9 @@
         <h2 id="method-title">Judged element by element</h2>
         <p class="lead">Official judging assembles the technical element score one element at a time: the exact name of an element fixes its base value in the rulebook, and only the execution is left to judgment. Instead of regressing a whole program to one number, we keep that structure.</p>
         <div class="steps">
-          <article class="step spot" data-stage="spot" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Spot</h3><p>Find where each element starts and ends, and whether it is a jump, a spin or a step sequence.</p><p class="out">Intervals and coarse types</p></article>
-          <article class="step spell" data-stage="spell" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Spell</h3><p>Look again at each interval at sub-second density and retrieve its exact name among 205 rule-defined categories.</p><p class="out">Ranked exact names</p></article>
-          <article class="step score" data-stage="score" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Score</h3><p>Look the base value up in the ISU table, correct it with a BV residual, and grade execution against reference examples with known grades.</p><p class="out">Element scores and TES</p></article>
+          <article class="step spot" data-stage="spot" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><p><i></i><b>Spot:</b> Find where each element starts and ends, and whether it is a jump, a spin or a step sequence.</p></article>
+          <article class="step spell" data-stage="spell" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><p><i></i><b>Spell:</b> Look again at each interval at sub-second density and retrieve its exact name among 205 rule-defined categories.</p></article>
+          <article class="step score" data-stage="score" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><p><i></i><b>Score:</b> Look the base value up in the ISU table, correct it with a BV residual, and grade execution against reference examples with known grades.</p></article>
         </div>
         <figure class="fig framework" id="frameworkFig">
           <button type="button" data-zoom="assets/images/framework.webp" aria-label="Enlarge the framework figure"><span class="fig-canvas" id="framework"><img src="assets/images/framework.webp" width="2389" height="1114" loading="lazy" alt="Framework: frozen video-language features feed Spot; Spell uses Temporal Foveation and the Atom Patch; Score combines base-value lookup with reference-based execution grading. A separate audio-visual branch predicts PCS."><span class="region" data-stage="spot" style="left:31.27%;top:0.00%;width:17.33%;height:66.07%"></span><span class="region" data-stage="spell" style="left:49.64%;top:0.00%;width:19.34%;height:66.07%"></span><span class="region" data-stage="score" style="left:68.82%;top:0.00%;width:31.18%;height:66.07%"></span></span></button>

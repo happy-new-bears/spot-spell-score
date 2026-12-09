@@ -14,7 +14,7 @@ Pages settings: **Deploy from a branch**, branch **main**, folder **/docs**.
 - `assets/demo/programs.json`: per-element predictions that drive the live demonstration.
 - `assets/videos/program_*.mp4`: muted program videos (H.264, up to 1280 px wide, one keyframe per second).
 - `assets/images/`: video posters and paper figures.
-- `assets/fonts/`: Fredoka and Nunito (SIL Open Font License), latin subset.
+- `assets/fonts/`: Google Sans and Noto Sans (SIL Open Font License), latin subset.
 - `tables.json`: the result tables as data, with the source file's SHA-256.
 
 ## Live demonstration

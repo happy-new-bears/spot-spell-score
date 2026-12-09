@@ -484,7 +484,7 @@ function buildPicker() {
     b.type = "button";
     b.className = "prog";
     b.setAttribute("aria-pressed", "false");
-    b.innerHTML = `<img src="${p.poster}" alt="" width="112" height="63" loading="lazy"><span><span class="ev">${esc(p.event)}</span><br><span class="ct">${p.category}, short program</span></span>`;
+    b.innerHTML = `<img src="${p.poster}" alt="" width="88" height="50" loading="lazy"><span><span class="ev">${esc(p.event)}</span><br><span class="ct">${p.category}, short program</span></span>`;
     b.addEventListener("click", () => { userPaused = false; load(i); });
     box.appendChild(b);
   });

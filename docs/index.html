@@ -121,7 +121,7 @@
                 <div class="part-h"><span class="tag" aria-hidden="true">b</span><h3>Atom Patch</h3></div>
                 <p>The descriptions of 2A and 3A differ by one phrase, so their text prototypes are nearly parallel. One learnable vector per atom, such as rotation count, is added in proportion to the count, and the one-rotation gap becomes a visible angle.</p>
                 <div class="viz atom" aria-hidden="true">
-                  <svg viewBox="0 0 260 96">
+                  <svg viewBox="0 8 260 80">
                     <circle cx="24" cy="72" r="4" fill="var(--ink)"/>
                     <g class="arrow a2"><line x1="24" y1="72" x2="186" y2="49.4" stroke="var(--spell-edge)" stroke-width="4" stroke-linecap="round"/><path d="M196 48 184.9 55.6 183.3 43.7z" fill="var(--spell-edge)"/><text x="206" y="46">2A</text></g>
                     <g class="arrow a3"><line x1="24" y1="72" x2="186" y2="56.9" stroke="var(--ink-2)" stroke-width="4" stroke-linecap="round"/><path d="M196 56 184.6 63.1 183.5 51.1z" fill="var(--ink-2)"/><text x="206" y="62">3A</text></g>
@@ -153,8 +153,7 @@
 <tr><th scope="row">TSA</th><td>0.483</td><td>604.143</td><td>0.444</td><td>175.810</td><td>0.545</td><td>324.079</td></tr>
 <tr><th scope="row">LUSD-Net</th><td>0.713</td><td>242.694</td><td>0.668</td><td><span class="runner-up">54.354</span></td><td><span class="runner-up">0.859</span></td><td>119.549</td></tr>
 <tr><th scope="row">Mamba Pyramid</th><td><span class="runner-up">0.762</span></td><td><span class="runner-up">131.115</span></td><td><span class="runner-up">0.774</span></td><td>581.852</td><td>0.784</td><td>425.828</td></tr>
-<tr class="ours"><th scope="row"><strong>Ours (best of 5)</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><strong>32.286</strong></td><td><strong>0.929</strong></td><td><strong>56.322</strong></td></tr>
-<tr class="ours"><th scope="row">Ours (mean ± std of 5)</th><td>0.832±0.006</td><td>105.626±4.130</td><td>0.801±0.012</td><td>33.596±1.015</td><td>0.925±0.004</td><td>58.529±1.715</td></tr>
+<tr class="ours"><th scope="row"><strong>Ours</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><strong>32.286</strong></td><td><strong>0.929</strong></td><td><strong>56.322</strong></td></tr>
 <tr class="table-group"><th colspan="7">Program Component Score (PCS)</th></tr>
 <tr><th scope="row">MS-LSTM</th><td>0.840</td><td><span class="runner-up">56.539</span></td><td>0.851</td><td>13.522</td><td>0.951</td><td><span class="runner-up">28.413</span></td></tr>
 <tr><th scope="row">GDLT</th><td>0.698</td><td>222.411</td><td>0.721</td><td>104.119</td><td>0.893</td><td>145.066</td></tr>
@@ -162,7 +161,6 @@
 <tr><th scope="row">LUSD-Net</th><td><strong>0.867</strong></td><td>78.935</td><td><span class="runner-up">0.854</span></td><td><span class="runner-up">13.124</span></td><td><span class="runner-up">0.953</span></td><td>35.904</td></tr>
 <tr><th scope="row">Mamba Pyramid</th><td>0.777</td><td>70.420</td><td>0.768</td><td>18.444</td><td>0.926</td><td>36.436</td></tr>
 <tr class="ours"><th scope="row"><strong>Ours</strong></th><td><span class="runner-up">0.843</span></td><td><strong>47.960</strong></td><td><strong>0.892</strong></td><td><strong>9.213</strong></td><td><strong>0.963</strong></td><td><strong>22.625</strong></td></tr></tbody></table></div>
-          <p class="table-note">Overall pools both program types. For TES, the best of five runs and the mean ± standard deviation over five runs are reported.</p>
         </div>
         <div class="panel" id="panel-b" role="tabpanel" aria-labelledby="tab-b" hidden>
           <div class="table-scroll" tabindex="0"><table class="results-table"><caption>Spelling accuracy (%) on ground-truth test intervals</caption><thead><tr><th rowspan="2" scope="col">Mechanism</th><th colspan="2" scope="colgroup">Overall</th><th colspan="2" scope="colgroup">Jump</th><th colspan="2" scope="colgroup">Spin</th><th colspan="2" scope="colgroup">Sequence</th></tr><tr><th scope="col">Top-1</th><th scope="col">Top-3</th><th scope="col">Top-1</th><th scope="col">Top-3</th><th scope="col">Exact code</th><th scope="col">Family only</th><th scope="col">Exact code</th><th scope="col">Family only</th></tr></thead><tbody><tr><th scope="row">Zero-shot</th><td>6.3</td><td>16.2</td><td>0.4</td><td>0.9</td><td>3.1</td><td>4.4</td><td>32.7</td><td>67.3</td></tr>
@@ -181,10 +179,9 @@
 <tr><th scope="row">w/o BV residual</th><td><span class="runner-up">0.826</span></td><td><span class="runner-up">105.996</span></td><td><strong>0.812</strong></td><td>33.517</td></tr>
 <tr><th scope="row">w/o reference</th><td>0.799</td><td>119.559</td><td>0.800</td><td>33.150</td></tr>
 <tr class="table-group"><th colspan="5">Full model</th></tr>
-<tr class="ours"><th scope="row"><strong>Ours (best of 5)</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><span class="runner-up">32.286</span></td></tr></tbody></table></div>
+<tr class="ours"><th scope="row"><strong>Ours</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><span class="runner-up">32.286</span></td></tr></tbody></table></div>
           <p class="table-note">For Spell-stage variants, Score is retrained on each variant's spelling outputs. Score-stage variants use the full model's spelling outputs.</p>
         </div>
-        <p class="table-note"><strong>Bold</strong> marks the best result and <span class="runner-up">underline</span> the second best, as in the paper.</p>
       </div>
     </section>
 

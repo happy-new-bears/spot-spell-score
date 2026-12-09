@@ -272,9 +272,42 @@ function fillSlot(k, animate) {
 function updateTotal(animate) {
   let ours = 0;
   committed.forEach((c, k) => { if (c) ours += P.elements[k].score; });
-  $("tes").textContent = fmt(ours);
+  // Element scores are rounded, so once all are in, show the program TES itself.
+  $("tes").textContent = fmt(committed.every(Boolean) ? P.tes : ours);
   const t = $("total");
   if (animate) { t.classList.remove("bump"); void t.offsetWidth; t.classList.add("bump"); }
+}
+
+/* After the last element: the full sheet, our prediction beside the official one. */
+function renderReport(animate) {
+  const r = $("report");
+  const done = P && committed.length && committed.every(Boolean);
+  r.hidden = !done;
+  if (!done) { r.innerHTML = ""; return; }
+  const delta = (x) => `<td class="d num${Math.abs(x) < 0.5 ? " close" : ""}">${signed(x)}</td>`;
+  const rows = P.elements.map((e, k) => `
+    <tr style="--k:${k}">
+      <td class="n">${k + 1}</td>
+      <td class="l"><span class="ty ${e.type}">${TYPE[e.type]}</span></td>
+      <th scope="row">${esc(e.name)}${e.official_name !== e.name ? `<small>Official: ${esc(e.official_name)}</small>` : ""}</th>
+      <td class="num">${fmt(e.effective_bv)}</td>
+      <td class="num">${signed(e.goe_points)}</td>
+      <td class="num ours">${fmt(e.score)}</td>
+      <td class="num">${fmt(e.official_score)}</td>
+      ${delta(e.score - e.official_score)}
+    </tr>`).join("");
+  r.innerHTML = `
+    <div class="report-h">
+      <h3>Score sheet <span>${esc(P.event)}, ${esc(P.category)}</span></h3>
+      <button type="button" class="btn" id="nextProg">Next program</button>
+    </div>
+    <div class="table-scroll"><table class="results-table sheet-table${animate ? " go" : ""}">
+      <thead><tr><th scope="col">#</th><th scope="col" class="l">Class</th><th scope="col" class="l">Exact name</th><th scope="col">Base value</th><th scope="col">GOE</th><th scope="col">Ours</th><th scope="col">Official</th><th scope="col">Δ</th></tr></thead>
+      <tbody>${rows}</tbody>
+      <tfoot><tr><td></td><td></td><th scope="row">TES</th><td></td><td></td><td class="num ours">${fmt(P.tes)}</td><td class="num">${fmt(P.official_tes)}</td>${delta(P.tes - P.official_tes)}</tr></tfoot>
+    </table></div>`;
+  $("nextProg").addEventListener("click", () => { userPaused = false; nextProgram(); });
+  if (animate) r.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
 }
 
 function activeAt(t) { return P.elements.findIndex((e) => t >= e.start && t < e.end); }
@@ -291,6 +324,7 @@ function syncTo(t) {
     else { s.className = "slot"; s.innerHTML = ""; segs[k].classList.remove("done"); }
   });
   updateTotal(false);
+  renderReport(false);
   const k = activeAt(t);
   resetSpotBody();
   const last = committed.lastIndexOf(true);
@@ -341,19 +375,18 @@ function beat(k) {
   setLive("spell");
   $("scoreBody").innerHTML = waitHTML("Looking up the base value");
   later(1400, () => { renderScore(k, true); setLive("score"); });
-  later(3000, () => { committed[k] = true; fillSlot(k, true); updateTotal(true); setLive(null); });
+  later(3000, () => { committed[k] = true; fillSlot(k, true); updateTotal(true); setLive(null); if (k === P.elements.length - 1) later(700, () => renderReport(true)); });
   later(3700, () => {
     $("hold").classList.remove("on");
     beatK = -1;
     mode = "play";
-    if (k === P.elements.length - 1) later(2600, () => nextProgram());
-    else if (!userPaused && inView) start();
+    if (!userPaused && inView) start();
     else mode = "idle";
   });
 }
 function finishBeat() {
   clearTimers();
-  if (beatK >= 0 && !committed[beatK]) { committed[beatK] = true; fillSlot(beatK, false); updateTotal(false); renderScore(beatK, false); }
+  if (beatK >= 0 && !committed[beatK]) { committed[beatK] = true; fillSlot(beatK, false); updateTotal(false); renderScore(beatK, false); renderReport(false); }
   $("hold").classList.remove("on");
   beatK = -1;
   mode = "paused";
@@ -493,7 +526,8 @@ video.addEventListener("playing", () => { if (mode !== "hold") $("hold").classLi
 setInterval(() => {
   if (mode === "play" && video.paused && !video.ended && !video.seeking && !drag && inView && !document.hidden) video.play().catch(() => {});
 }, 1500);
-video.addEventListener("ended", () => { if (mode !== "hold") later(1500, () => nextProgram()); });
+// The program ends on its score sheet; the next one starts from the sheet's button or the picker.
+video.addEventListener("ended", () => { if (mode !== "hold") stop(false); });
 
 new IntersectionObserver((entries) => {
   inView = entries[0].isIntersecting;

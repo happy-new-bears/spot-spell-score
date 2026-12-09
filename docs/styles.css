@@ -305,6 +305,23 @@ p { margin: 0; }
 .eq.go .term, .eq.go .op { animation: pop .4s var(--ease-spring) both; animation-delay: calc(var(--k) * .16s); }
 .result.go { animation: pop .5s var(--ease-spring) both; animation-delay: .7s; }
 
+/* End-of-program sheet: ours beside the official one */
+.report { margin-top: 18px; }
+.report-h { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.report-h h3 span { margin-left: 8px; font: 400 var(--t-small)/1.4 var(--font-body); color: var(--muted); }
+.sheet-table th, .sheet-table td { text-align: right; }
+.sheet-table .n { color: var(--muted); text-align: left; width: 1%; }
+.sheet-table .l, .sheet-table tbody th, .sheet-table tfoot th { text-align: left; }
+.sheet-table tbody th { font: 600 17px/1.2 var(--font-display); }
+.sheet-table tbody th small { display: block; font: 700 12px/1.4 var(--font-body); color: var(--spell-deep); }
+.sheet-table .ours { font-weight: 800; color: var(--ink); background: var(--score-tint); }
+.sheet-table .d { color: var(--muted); font-weight: 700; }
+.sheet-table .d.close { color: var(--spot-deep); }
+.sheet-table tfoot th, .sheet-table tfoot td { border-top: 2px solid var(--line); border-bottom: 0; font-weight: 800; font-size: var(--t-body); padding-top: 12px; padding-bottom: 12px; }
+.sheet-table .ty { padding: 1px 8px; border-radius: var(--r-pill); font-size: 12px; font-weight: 800; background: var(--sunken); color: var(--ink-2); }
+.sheet-table.go tbody tr { animation: pop .4s var(--ease-spring) both; animation-delay: calc(var(--k) * 90ms); }
+.sheet-table.go tfoot tr { animation: pop .5s var(--ease-spring) both; animation-delay: .75s; }
+
 /* Score sheet */
 .sheet { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)) minmax(150px, 1.3fr); gap: 10px; margin-top: 18px; }
 .slot {
@@ -468,6 +485,11 @@ dialog.zoom button { position: sticky; top: 0; float: right; margin-bottom: 8px;
   .player { padding: 12px; gap: 14px; }
   .steps, .pair, .links-grid, .naming { grid-template-columns: minmax(0, 1fr); }
   .naming .fig { position: static; }
+  .sheet-table tr > :nth-child(2), .sheet-table tr > :nth-child(4), .sheet-table tr > :nth-child(5) { display: none; }
+  .sheet-table th, .sheet-table td { padding: 9px 10px; }
+  .report-h { align-items: flex-start; }
+  .report-h h3 span { display: block; margin: 2px 0 0; }
+  .report-h .btn { white-space: nowrap; }
   .sheet { grid-template-columns: repeat(7, 112px) 150px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; }
   .slot { min-height: 76px; scroll-snap-align: start; }
   .total { grid-column: auto; display: grid; grid-template-columns: none; }

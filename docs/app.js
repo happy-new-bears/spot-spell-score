@@ -44,6 +44,61 @@ document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("clic
 $("zoomClose").addEventListener("click", () => zoom.close());
 zoom.addEventListener("click", (e) => { if (e.target === zoom) zoom.close(); });
 
+/* ── Title: each word acts out its verb ── */
+const COLORS = { spot: "--spot", spell: "--spell", score: "--score" };
+const SPELLS = [[["3Lz+3T", 81], ["3Lz+2T", 16], ["3Lz+4T", 3]], [["2A", 93], ["1A", 5], ["2F", 2]], [["3Lz+2T", 42], ["2Lz+3T", 42], ["3Lz+1T", 17]]];
+const SCORES = ["+8.39", "+9.55", "+4.27", "+6.32"];
+let spellN = 0, scoreN = 0;
+function actOut(w) {
+  if (w.dataset.busy) return;
+  w.dataset.busy = "1";
+  setTimeout(() => delete w.dataset.busy, 1300);
+  const stage = w.dataset.stage;
+  w.querySelectorAll(".chips, .float").forEach((n) => n.remove());
+  w.classList.remove("sweep"); void w.offsetWidth; w.classList.add("sweep");
+  if (stage === "spot") {
+    w.querySelectorAll(".bk").forEach((b) => b.remove());
+    for (const side of ["l", "r"]) {
+      const b = document.createElement("span");
+      b.className = "bk go " + side;
+      b.setAttribute("aria-hidden", "true");
+      w.appendChild(b);
+      setTimeout(() => b.remove(), 1600);
+    }
+  } else if (stage === "spell") {
+    const box = document.createElement("span");
+    box.className = "chips";
+    box.setAttribute("aria-hidden", "true");
+    box.innerHTML = SPELLS[spellN++ % SPELLS.length].map(([n, p], k) => `<span class="chip${k ? "" : " top"}" style="--k:${k}">${n} ${p}%</span>`).join("");
+    w.appendChild(box);
+    setTimeout(() => box.remove(), 2200);
+  } else {
+    const f = document.createElement("span");
+    f.className = "float";
+    f.setAttribute("aria-hidden", "true");
+    f.textContent = SCORES[scoreN++ % SCORES.length];
+    w.appendChild(f);
+    setTimeout(() => f.remove(), 1800);
+  }
+}
+function bubbles(x, y, stage) {
+  if (reduceMotion) return;
+  const color = getComputedStyle(document.documentElement).getPropertyValue(COLORS[stage]);
+  for (let i = 0; i < 12; i++) {
+    const b = document.createElement("span");
+    const a = (Math.PI * 2 * i) / 12 + Math.random() * 0.5;
+    const r = 36 + Math.random() * 46;
+    b.className = "bubble" + (i % 3 === 0 ? " ring" : "");
+    b.style.cssText = `left:${x}px;top:${y}px;--c:${color};--s:${6 + Math.random() * 10}px;--dx:${Math.cos(a) * r}px;--dy:${Math.sin(a) * r - 18}px`;
+    document.body.appendChild(b);
+    setTimeout(() => b.remove(), 1000);
+  }
+}
+document.querySelectorAll(".title .w").forEach((w) => {
+  w.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") actOut(w); });
+  w.addEventListener("click", (e) => { bubbles(e.clientX, e.clientY, w.dataset.stage); delete w.dataset.busy; actOut(w); });
+});
+
 /* ── Method: selecting a step highlights its stage in the framework figure ── */
 const steps = [...document.querySelectorAll(".step[data-stage]")];
 const figure = $("frameworkFig");

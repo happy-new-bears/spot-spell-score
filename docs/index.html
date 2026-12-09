@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spot, Spell, Score: rule-aligned fine-grained figure skating assessment. Explore video demonstrations, exact element naming, and the results on FineFS.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Spot, Spell, Score">
+  <meta property="og:description" content="Rule-Aligned Fine-Grained Figure Skating Assessment">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://happy-new-bears.github.io/spot-spell-score/assets/images/judging-pipeline.webp">
+  <title>Spot, Spell, Score — Rule-Aligned Figure Skating Assessment</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="wordmark" href="#top" aria-label="Spot, Spell, Score home"><span class="spot">Spot.</span> <span class="spell">Spell.</span> <span class="score">Score.</span></a>
+      <div class="nav-links"><a href="#demos">Demos</a><a href="#approach">Approach</a><a href="#results">Results</a><a href="#resources">Resources</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero shell" id="top" aria-labelledby="paper-title">
+      <p class="eyebrow">Fine-grained figure skating assessment</p>
+      <h1 id="paper-title"><span class="spot">Spot,</span> <span class="spell">Spell,</span> <span class="score">Score</span></h1>
+      <p class="paper-subtitle">Rule-Aligned Fine-Grained<br class="desktop-break"> Figure Skating Assessment</p>
+      <div id="paper-authors" class="paper-authors" hidden></div>
+      <div id="paper-affiliations" class="paper-affiliations" hidden></div>
+      <p id="paper-venue" class="paper-venue" hidden></p>
+      <div class="resource-pills" aria-label="Paper resources">
+        <button class="pill pill-disabled" id="paper-pdf" type="button" disabled aria-label="Paper PDF link to be added">Paper PDF</button>
+        <button class="pill pill-disabled" id="paper-arxiv" type="button" disabled aria-label="arXiv link to be added">arXiv</button>
+        <a class="pill pill-dark" href="https://github.com/happy-new-bears/spot-spell-score" target="_blank" rel="noopener">Code</a>
+        <a class="pill" href="https://huggingface.co/lemonweed6312/spot-spell-score" target="_blank" rel="noopener">Models</a>
+        <a class="pill" href="https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features" target="_blank" rel="noopener">Dataset</a>
+      </div>
+      <p class="hero-line">Find each element. Name it exactly. Grade its execution.</p>
+      <figure class="hero-figure">
+        <button class="figure-zoom" type="button" data-figure="assets/images/judging-pipeline.webp" aria-label="Enlarge the judging pipeline figure"><img src="assets/images/judging-pipeline.webp" width="2353" height="1126" alt="The official judging protocol and the Spot–Spell–Score pipeline, from element localization and exact naming to base-value lookup and execution grading."></button>
+        <figcaption>A score sheet built element by element: temporal intervals, exact names, base values, and execution grades.</figcaption>
+      </figure>
+    </section>
+
+    <section class="abstract-section" aria-labelledby="abstract-title">
+      <div class="reading-column">
+        <p class="eyebrow">Overview</p>
+        <h2 id="abstract-title">From a program to its scoring elements.</h2>
+        <p>Figure skating’s Technical Element Score is assembled from individual elements. Each exact name determines a base value in the ISU rulebook, while the grade of execution measures how the element was performed.</p>
+        <p>We follow this structure with <strong>Spot</strong>, <strong>Spell</strong>, and <strong>Score</strong>. The framework localizes elements, retrieves their exact names from a vocabulary of <strong>205 categories</strong>, looks up base values, and assesses execution. <strong>Temporal Foveation</strong> captures fine temporal detail, and the <strong>Atom Patch</strong> models shared components and ordinal relations in the name vocabulary. A separate audio-visual branch predicts the Program Component Score.</p>
+      </div>
+    </section>
+
+    <section class="section shell" id="demos" aria-labelledby="demos-title">
+      <div class="section-heading"><p class="eyebrow">Video demonstrations</p><h2 id="demos-title">Watch how a score is built.</h2><p>Follow the detected intervals, ranked element names, retrieved base values, and running technical score.</p></div>
+      <div class="video-stage">
+        <video id="demo-player" controls playsinline preload="metadata" poster="assets/images/demo_129.webp" width="1280" height="720" aria-label="FineFS 129 score-sheet walkthrough">
+          <source src="assets/videos/demo_129.mp4" type="video/mp4">
+          <a href="assets/videos/demo_129.mp4">Open the video</a>
+        </video>
+        <div class="video-caption"><span id="demo-current">FineFS 129 · Short program</span><span>Pause, seek, or view fullscreen.</span></div>
+      </div>
+      <div class="demo-choices" role="group" aria-label="Choose a video demonstration"><button class="demo-choice" type="button" aria-pressed="true" data-demo="0" data-video="assets/videos/demo_129.mp4" data-poster="assets/images/demo_129.webp" data-label="FineFS 129 · Short program">
+      <img src="assets/images/demo_129.webp" width="320" height="180" loading="lazy" alt="Score-sheet walkthrough for FineFS 129">
+      <span class="demo-choice-text"><strong>FineFS 129</strong><span>Short program · 1:21</span></span>
+    </button>
+<button class="demo-choice" type="button" aria-pressed="false" data-demo="1" data-video="assets/videos/demo_144.mp4" data-poster="assets/images/demo_144.webp" data-label="FineFS 144 · Short program">
+      <img src="assets/images/demo_144.webp" width="320" height="180" loading="lazy" alt="Score-sheet walkthrough for FineFS 144">
+      <span class="demo-choice-text"><strong>FineFS 144</strong><span>Short program · 1:18</span></span>
+    </button>
+<button class="demo-choice" type="button" aria-pressed="false" data-demo="2" data-video="assets/videos/demo_533.mp4" data-poster="assets/images/demo_533.webp" data-label="FineFS 533 · Short program">
+      <img src="assets/images/demo_533.webp" width="320" height="180" loading="lazy" alt="Score-sheet walkthrough for FineFS 533">
+      <span class="demo-choice-text"><strong>FineFS 533</strong><span>Short program · 1:21</span></span>
+    </button>
+<button class="demo-choice" type="button" aria-pressed="false" data-demo="3" data-video="assets/videos/demo_sp46.mp4" data-poster="assets/images/demo_sp46.webp" data-label="FineFS 46 · Short program">
+      <img src="assets/images/demo_sp46.webp" width="320" height="180" loading="lazy" alt="Score-sheet walkthrough for FineFS 46">
+      <span class="demo-choice-text"><strong>FineFS 46</strong><span>Short program · 1:20</span></span>
+    </button></div>
+    </section>
+
+    <section class="section section-tinted" id="approach" aria-labelledby="approach-title">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">The approach</p><h2 id="approach-title">Follow the judging protocol.</h2><p>The technical score follows a chain of element-level decisions.</p></div>
+        <div class="stages">
+          <article class="stage stage-spot"><h3>Spot</h3><p>Predict each element’s start and end time, and its coarse category: jump, spin, or sequence.</p><span>Temporal intervals + coarse types</span></article>
+          <article class="stage stage-spell"><h3>Spell</h3><p>Re-examine each interval and retrieve exact-name candidates from the 205 rule-defined categories.</p><span>Ranked exact element names</span></article>
+          <article class="stage stage-score"><h3>Score</h3><p>Retrieve base values, predict BV corrections, and compare execution with training references to estimate grades.</p><span>Element scores + program TES</span></article>
+        </div>
+        <figure class="paper-figure">
+          <button class="figure-zoom" type="button" data-figure="assets/images/framework.webp" aria-label="Enlarge the framework overview"><img src="assets/images/framework.webp" width="2389" height="1114" loading="lazy" alt="Framework architecture: frozen video-language features feed Spot, temporal foveation and Atom Patch in Spell, and BV lookup with reference-based execution grading in Score. A separate audio-visual branch predicts PCS."></button>
+          <figcaption>Overview of the framework. The TES branch follows Spot–Spell–Score; the PCS branch combines program-level visual and music features.</figcaption>
+        </figure>
+        <div class="mechanism-heading"><h3>A closer look at exact naming.</h3></div>
+        <figure class="paper-figure detail-figure">
+          <button class="figure-zoom" type="button" data-figure="assets/images/temporal-foveation-atom-patch.webp" aria-label="Enlarge Temporal Foveation and Atom Patch"><img src="assets/images/temporal-foveation-atom-patch.webp" loading="lazy" alt="Temporal Foveation aligns context and detail tokens in a shared time axis. Atom Patch refines text prototypes using shared compositional and ordinal attributes."></button>
+        </figure>
+        <div class="mechanisms">
+          <article><h3>Temporal Foveation</h3><p>Context tokens and dense detail tokens share one time axis. Cross-attention and attention pooling produce an element representation for exact-name retrieval.</p></article>
+          <article><h3>Atom Patch</h3><p>Shared atom vectors encode jump composition, rotation count, and spin attributes. These learned offsets refine the frozen text prototypes.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="results" aria-labelledby="results-title">
+      <div class="section-heading"><p class="eyebrow">Experiments on FineFS</p><h2 id="results-title">Results from the paper.</h2><p>SRCC measures rank correlation. MSE is reported in the original score range.</p></div>
+      <div class="result-tabs" role="tablist" aria-label="Paper results">
+        <button type="button" id="tab-scoring" role="tab" aria-selected="true" aria-controls="panel-scoring" tabindex="0">Score prediction</button>
+        <button type="button" id="tab-spelling" role="tab" aria-selected="false" aria-controls="panel-spelling" tabindex="-1">Exact naming</button>
+        <button type="button" id="tab-components" role="tab" aria-selected="false" aria-controls="panel-components" tabindex="-1">Component analysis</button>
+      </div>
+      <div id="panel-scoring" role="tabpanel" aria-labelledby="tab-scoring">
+        <div class="table-scroll" role="region" aria-label="TES and PCS prediction results" tabindex="0">
+          <table class="results-table"><caption>TES and PCS prediction on FineFS</caption><thead><tr><th rowspan="2" scope="col">Method</th><th colspan="2" scope="colgroup">Free skating</th><th colspan="2" scope="colgroup">Short program</th><th colspan="2" scope="colgroup">Overall</th></tr><tr><th scope="col">SRCC ↑</th><th scope="col">MSE ↓</th><th scope="col">SRCC ↑</th><th scope="col">MSE ↓</th><th scope="col">SRCC ↑</th><th scope="col">MSE ↓</th></tr></thead><tbody><tr class="table-group"><th colspan="7">Technical Element Score (TES)</th></tr>
+<tr><th scope="row">MS-LSTM</th><td>0.690</td><td>182.316</td><td>0.617</td><td>60.300</td><td>0.855</td><td><span class="runner-up">102.536</span></td></tr>
+<tr><th scope="row">GDLT</th><td>0.658</td><td>358.695</td><td>0.574</td><td>129.436</td><td>0.805</td><td>208.795</td></tr>
+<tr><th scope="row">TSA</th><td>0.483</td><td>604.143</td><td>0.444</td><td>175.810</td><td>0.545</td><td>324.079</td></tr>
+<tr><th scope="row">LUSD-Net</th><td>0.713</td><td>242.694</td><td>0.668</td><td><span class="runner-up">54.354</span></td><td><span class="runner-up">0.859</span></td><td>119.549</td></tr>
+<tr><th scope="row">Mamba Pyramid</th><td><span class="runner-up">0.762</span></td><td><span class="runner-up">131.115</span></td><td><span class="runner-up">0.774</span></td><td>581.852</td><td>0.784</td><td>425.828</td></tr>
+<tr class="ours"><th scope="row"><strong>Ours (best of 5)</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><strong>32.286</strong></td><td><strong>0.929</strong></td><td><strong>56.322</strong></td></tr>
+<tr class="ours"><th scope="row">Ours (mean ± std of 5)</th><td>0.832±0.006</td><td>105.626±4.130</td><td>0.801±0.012</td><td>33.596±1.015</td><td>0.925±0.004</td><td>58.529±1.715</td></tr>
+<tr class="table-group"><th colspan="7">Program Component Score (PCS)</th></tr>
+<tr><th scope="row">MS-LSTM</th><td>0.840</td><td><span class="runner-up">56.539</span></td><td>0.851</td><td>13.522</td><td>0.951</td><td><span class="runner-up">28.413</span></td></tr>
+<tr><th scope="row">GDLT</th><td>0.698</td><td>222.411</td><td>0.721</td><td>104.119</td><td>0.893</td><td>145.066</td></tr>
+<tr><th scope="row">TSA</th><td>0.604</td><td>516.520</td><td>0.610</td><td>188.907</td><td>0.520</td><td>302.312</td></tr>
+<tr><th scope="row">LUSD-Net</th><td><strong>0.867</strong></td><td>78.935</td><td><span class="runner-up">0.854</span></td><td><span class="runner-up">13.124</span></td><td><span class="runner-up">0.953</span></td><td>35.904</td></tr>
+<tr><th scope="row">Mamba Pyramid</th><td>0.777</td><td>70.420</td><td>0.768</td><td>18.444</td><td>0.926</td><td>36.436</td></tr>
+<tr class="ours"><th scope="row"><strong>Ours</strong></th><td><span class="runner-up">0.843</span></td><td><strong>47.960</strong></td><td><strong>0.892</strong></td><td><strong>9.213</strong></td><td><strong>0.963</strong></td><td><strong>22.625</strong></td></tr></tbody></table>
+        </div>
+        <p class="table-note">All methods use the same train/test split. Overall pools both program types. For TES, the best of five runs and the mean ± standard deviation over five runs are reported.</p>
+      </div>
+      <div id="panel-spelling" role="tabpanel" aria-labelledby="tab-spelling" hidden>
+        <div class="table-scroll" role="region" aria-label="205-class exact-name prediction results" tabindex="0">
+          <table class="results-table"><caption>Spelling accuracy (%) on ground-truth test intervals</caption><thead><tr><th rowspan="2" scope="col">Mechanism</th><th colspan="2" scope="colgroup">Overall</th><th colspan="2" scope="colgroup">Jump</th><th colspan="2" scope="colgroup">Spin</th><th colspan="2" scope="colgroup">Sequence</th></tr><tr><th scope="col">Top-1</th><th scope="col">Top-3</th><th scope="col">Top-1</th><th scope="col">Top-3</th><th scope="col">Exact code</th><th scope="col">Family only</th><th scope="col">Exact code</th><th scope="col">Family only</th></tr></thead><tbody><tr><th scope="row">Zero-shot</th><td>6.3</td><td>16.2</td><td>0.4</td><td>0.9</td><td>3.1</td><td>4.4</td><td>32.7</td><td>67.3</td></tr>
+<tr><th scope="row">w/o retrieval (FC head)</th><td>51.7</td><td>77.2</td><td>36.2</td><td>61.8</td><td><span class="runner-up">69.8</span></td><td><span class="runner-up">90.0</span></td><td>61.9</td><td><strong>99.0</strong></td></tr>
+<tr><th scope="row">w/o Foveation</th><td>59.0</td><td><span class="runner-up">81.4</span></td><td><span class="runner-up">51.8</span></td><td><span class="runner-up">72.4</span></td><td>67.5</td><td>88.6</td><td>63.5</td><td>95.2</td></tr>
+<tr><th scope="row">w/o Atom Patch</th><td><span class="runner-up">59.8</span></td><td>79.1</td><td>50.8</td><td>70.3</td><td>68.4</td><td>88.5</td><td><strong>70.2</strong></td><td><span class="runner-up">98.7</span></td></tr>
+<tr class="ours"><th scope="row"><strong>Ours</strong></th><td><strong>63.7</strong></td><td><strong>84.7</strong></td><td><strong>57.8</strong></td><td><strong>78.5</strong></td><td><strong>70.5</strong></td><td><strong>91.6</strong></td><td><span class="runner-up">67.9</span></td><td>98.4</td></tr></tbody></table>
+        </div>
+        <p class="table-note">The vocabulary contains 156 jump names, 44 spin names, and 5 sequence names. Top-1 and Top-3 evaluate exact names; family-only accuracy groups names by element family.</p>
+      </div>
+      <div id="panel-components" role="tabpanel" aria-labelledby="tab-components" hidden>
+        <div class="table-scroll" role="region" aria-label="Spell and Score component ablation results" tabindex="0">
+          <table class="results-table"><caption>TES component ablations on FineFS</caption><thead><tr><th rowspan="2" scope="col">Mechanism</th><th colspan="2" scope="colgroup">Free skating</th><th colspan="2" scope="colgroup">Short program</th></tr><tr><th scope="col">SRCC ↑</th><th scope="col">MSE ↓</th><th scope="col">SRCC ↑</th><th scope="col">MSE ↓</th></tr></thead><tbody><tr class="table-group"><th colspan="5">Spell stage</th></tr>
+<tr><th scope="row">w/o retrieval</th><td>0.790</td><td>125.785</td><td>0.754</td><td>41.570</td></tr>
+<tr><th scope="row">w/o Foveation</th><td>0.788</td><td>116.530</td><td><span class="runner-up">0.806</span></td><td><strong>30.100</strong></td></tr>
+<tr><th scope="row">w/o Atom Patch</th><td><strong>0.830</strong></td><td>116.965</td><td>0.784</td><td>37.144</td></tr>
+<tr class="table-group"><th colspan="5">Score stage</th></tr>
+<tr><th scope="row">w/o BV residual</th><td><span class="runner-up">0.826</span></td><td><span class="runner-up">105.996</span></td><td><strong>0.812</strong></td><td>33.517</td></tr>
+<tr><th scope="row">w/o reference</th><td>0.799</td><td>119.559</td><td>0.800</td><td>33.150</td></tr>
+<tr class="table-group"><th colspan="5">Full model</th></tr>
+<tr class="ours"><th scope="row"><strong>Ours (best of 5)</strong></th><td><strong>0.830</strong></td><td><strong>101.723</strong></td><td><strong>0.812</strong></td><td><span class="runner-up">32.286</span></td></tr></tbody></table>
+        </div>
+        <p class="table-note">For Spell-stage variants, Score is retrained using each variant’s spelling outputs. Score-stage variants use the full model’s spelling outputs.</p>
+      </div>
+      <p class="table-key"><strong>Bold</strong> marks the best result; <span class="runner-up">underlining</span> marks the second-best result, following the paper.</p>
+    </section>
+
+    <section class="section section-tinted" id="resources" aria-labelledby="resources-title">
+      <div class="shell">
+        <div class="section-heading"><p class="eyebrow">Code, models, and features</p><h2 id="resources-title">Run the pipeline.</h2><p>Download the resources and follow the training and testing commands in the README.</p></div>
+        <div class="resources-grid">
+          <a class="resource-card" href="https://github.com/happy-new-bears/spot-spell-score" target="_blank" rel="noopener"><span class="resource-type">GitHub</span><h3>Code &amp; instructions</h3><p>Two-stage training, feature-to-result testing, and class-description composition.</p><span class="resource-address">happy-new-bears/spot-spell-score</span></a>
+          <a class="resource-card" href="https://huggingface.co/lemonweed6312/spot-spell-score" target="_blank" rel="noopener"><span class="resource-type">Hugging Face · Models</span><h3>Checkpoints &amp; exemplars</h3><p>Spot + Spell and Score checkpoints, the exemplar bank, text prototypes, and atom mappings.</p><span class="resource-address">lemonweed6312/spot-spell-score</span></a>
+          <a class="resource-card" href="https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features" target="_blank" rel="noopener"><span class="resource-type">Hugging Face · Dataset</span><h3>Features &amp; annotations</h3><p>Visual, flow, and skeleton features, corrected annotations, splits, and exported predictions.</p><span class="resource-address">lemonweed6312/spot-spell-score-features</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="wordmark" href="#top"><span class="spot">Spot.</span> <span class="spell">Spell.</span> <span class="score">Score.</span></a><p>Rule-Aligned Fine-Grained Figure Skating Assessment</p></footer>
+  <dialog class="figure-dialog" id="figure-dialog" aria-label="Enlarged paper figure"><button id="close-figure" type="button" aria-label="Close enlarged figure">Close</button><img id="enlarged-figure" alt=""></dialog>
+</body>
+</html>

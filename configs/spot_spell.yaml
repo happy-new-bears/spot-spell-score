@@ -1,0 +1,80 @@
+exp_name: spot_spell
+seed: 42
+fine_ann_json: data/metadata/tal_annotations.json
+label_map_fine: assets/labels/label_map_fine.json
+fine_to_coarse_json: assets/labels/fine_to_coarse.json
+atom_matrix: resources/assets/atoms/atom_matrix.npy
+proto_dir: resources/assets/text
+qwen_dir: data/qwen_l25_s25
+qwen_dense_dir: data/qwen_l5_s5
+flow_dir: data/i3d_flow
+model:
+  input_dim: 2048
+  proto_dim: 2048
+  hidden_dim: 512
+  num_backbone_layers: 4
+  num_head_layers: 2
+  fpn_strides:
+  - 1
+  - 2
+  - 4
+  - 8
+  regression_ranges:
+  - - 0
+    - 4
+  - - 4
+    - 8
+  - - 8
+    - 16
+  - - 16
+    - 100000000.0
+  cls_scale_init: 10.0
+  fine_scale_init: 10.0
+  score_thresh: 0.05
+  nms_thresh: 0.5
+  focal_alpha: 0.25
+  focal_gamma: 2.0
+  lambda_reg: 1.0
+  lambda_fine: 1.0
+  patch_alpha: 0.1
+  dense_dim: 2048
+  fovea_hidden: 512
+  fovea_nhead: 8
+  flow_dim: 1024
+  flow_density:
+    jump: 1
+    spin: 1
+    sequence: 1
+  fovea_density:
+    jump: 1
+    spin: 1
+    sequence: 0
+  quota:
+    short:
+      jump: 3
+      spin: 3
+      sequence: 1
+    free:
+      jump: 7
+      spin: 3
+      sequence: 2
+train:
+  batch_size: 64
+  num_workers: 0
+  epochs: 150
+  lr: 0.0001
+  weight_decay: 0.05
+  grad_clip: 1.0
+  amp: true
+  val_interval: 5
+  output_root: outputs
+  patch_weight_decay: 0.2
+  ema: true
+  ema_decay: 0.99
+  lr_schedule: cosine
+  warmup_epochs: 5
+eval:
+  tiou_thresholds:
+  - 0.3
+  - 0.5
+  - 0.7

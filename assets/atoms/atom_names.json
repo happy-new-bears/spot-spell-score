@@ -1,0 +1,24 @@
+{
+  "atom_names": [
+    "jt_T",
+    "jt_S",
+    "jt_Lo",
+    "jt_F",
+    "jt_Lz",
+    "jt_A",
+    "jt_Eu",
+    "rot_pos1",
+    "rot_pos2",
+    "rot_pos3",
+    "n_subjumps",
+    "spin_flying",
+    "spin_change_foot",
+    "spin_camel",
+    "spin_sit",
+    "spin_upright",
+    "spin_layback",
+    "spin_combo",
+    "spin_level"
+  ],
+  "num_fine": 205
+}

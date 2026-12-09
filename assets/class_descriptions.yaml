@@ -1,0 +1,253 @@
+meta:
+  video_instruction: Represent this figure skating video clip for technical element
+    localization.
+  text_instruction: 'Represent this figure skating technical element description for
+    localization: '
+  jump_template:
+    form_a: A figure skater {approach}, {takeoff}, {rotation}, {landing}.
+    form_b: '{name}: phase-ordered — {approach}; {takeoff}; {rotation}; {landing}.'
+  landing_phrase: and lands backward on one foot on an outside edge
+  combo_join: ' immediately followed by '
+  combo_tail_note: ' with no steps in between'
+jump_stems:
+  T:
+    name: Toe Loop
+    family: jump
+    approach: glides backward on one foot
+    takeoff: taps the toe pick of the free foot into the ice and springs off the back
+      outside edge of the skating foot
+  S:
+    name: Salchow
+    family: jump
+    approach: swings into a deep back inside edge with the free leg coming around
+    takeoff: jumps up from the back inside edge without any toe assist
+  Lo:
+    name: Loop
+    family: jump
+    approach: glides backward on a back outside edge with the free leg crossed in
+      front
+    takeoff: springs straight up from that back outside edge without a toe assist,
+      taking off and landing on the same foot
+  F:
+    name: Flip
+    family: jump
+    approach: glides backward toward the toe pick
+    takeoff: taps the toe pick of the free foot into the ice and takes off from a
+      back inside edge
+  Lz:
+    name: Lutz
+    family: jump
+    approach: travels on a long backward glide on an outside edge
+    takeoff: taps the toe pick of the free foot into the ice and takes off from the
+      back outside edge
+  A:
+    name: Axel
+    family: jump
+    approach: glides forward and steps onto a forward outside edge
+    takeoff: jumps directly off that forward outside edge while still facing forward
+      (the only jump taking off facing forward)
+  Eu:
+    name: Euler
+    family: jump
+    approach: continues directly from the backward outside landing edge of the preceding
+      jump
+    takeoff: takes off from that back outside edge without any toe-pick assistance
+    landing: and lands backward on the inside edge of the opposite foot
+rotation_phrase:
+  '1': turns once in the air
+  '2': turns twice in the air
+  '3': turns three times in the air
+  '4': turns four times in the air
+axel_rotation_phrase:
+  '1': turns one and a half times in the air
+  '2': turns two and a half times in the air
+  '3': turns three and a half times in the air
+  '4': turns four and a half times in the air
+spins:
+  USp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes an upright position with the skating
+      leg extended or slightly bent, and continues rotating on one foot without changing
+      the basic position.
+  LSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes an upright layback position with
+      the head and shoulders leaning backward and the back arched, and continues rotating
+      on one foot without changing the basic position.
+  CSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes a camel position with the free
+      leg extended backward and its knee higher than the hip, and continues rotating
+      on one foot without changing the basic position.
+  SSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes a sit position with the upper part
+      of the skating leg at least parallel to the ice, and continues rotating on one
+      foot without changing the basic position.
+  CCSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes a camel position on one foot with
+      the free leg extended backward and its knee higher than the hip, changes the
+      spinning foot during the continuous spin, and re-establishes a camel position
+      on the other foot.
+  CSSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes a sit position on one foot with
+      the upper part of the skating leg at least parallel to the ice, changes the
+      spinning foot during the continuous spin, and re-establishes a sit position
+      on the other foot.
+  CUSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin, establishes an upright position on one foot
+      with the skating leg extended or slightly bent, changes the spinning foot during
+      the continuous spin, and re-establishes an upright position on the other foot.
+  FCSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands in and establishes
+      a camel position with the free leg extended backward and its knee higher than
+      the hip, and continues rotating on one foot without changing the basic position.
+  FSSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands in and establishes
+      a sit position with the upper part of the skating leg at least parallel to the
+      ice, and continues rotating on one foot without changing the basic position.
+  FUSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands in and establishes
+      an upright position with the skating leg extended or slightly bent, and continues
+      rotating on one foot without changing the basic position.
+  CoSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters and maintains one continuous combination spin and, without
+      changing the spinning foot, establishes all three basic positions—camel, sit,
+      and upright—for at least two revolutions each in no prescribed order.
+  CCoSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters and maintains one continuous combination spin, establishes
+      all three basic positions—camel, sit, and upright—for at least two revolutions
+      each in no prescribed order, and changes the spinning foot during the spin,
+      either together with or separately from a position change.
+  FCCoSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands, and maintains
+      one continuous combination spin while establishing all three basic positions—camel,
+      sit, and upright—for at least two revolutions each in no prescribed order and
+      changing the spinning foot, either together with or separately from a position
+      change.
+  FCSSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands in and establishes
+      a sit position on one foot with the upper part of the skating leg at least parallel
+      to the ice, changes the spinning foot during the continuous spin, and re-establishes
+      a sit position on the other foot.
+  FCoSp:
+    coarse: spin
+    family: spin
+    visual_desc:
+    - A figure skater enters the spin with a clearly visible jump, lands, and maintains
+      one continuous combination spin while establishing all three basic positions—camel,
+      sit, and upright—for at least two revolutions each in no prescribed order without
+      changing the spinning foot.
+sequences:
+  StSq:
+    coarse: sequence
+    family: step_sequence
+    visual_desc:
+    - A figure skater performs a clearly identifiable step sequence that fully utilizes
+      the ice surface, distributes difficult turns and steps—including twizzles, brackets,
+      loops, counters, rockers, and choctaws—throughout the sequence, and follows
+      the character of the music, with short musical stops permitted.
+  ChSq:
+    coarse: sequence
+    family: choreo_sequence
+    visual_desc:
+    - A figure skater performs a clearly visible choreographic sequence in an unrestricted
+      pattern, combining at least two different skating movements—such as spirals,
+      arabesques, spread eagles, Ina Bauers, hydroblading, jumps of up to two revolutions,
+      or spins—which may be linked by steps and turns.
+spin_level_phrases:
+  B: The technical panel assigns Basic Level because no recognized spin difficulty
+    feature is credited.
+  '1': The technical panel assigns Level 1 because one recognized spin difficulty
+    feature is credited, such as a difficult position variation, difficult entry or
+    exit, clear change of edge, or clear increase of speed.
+  '2': The technical panel assigns Level 2 because two recognized spin difficulty
+    features are credited, such as difficult position variations, a difficult entry
+    or exit, a clear change of edge, or a clear increase of speed.
+  '3': The technical panel assigns Level 3 because three recognized spin difficulty
+    features are credited, such as difficult position variations, a difficult entry
+    or exit, a clear change of edge, or a clear increase of speed.
+  '4': 'The technical panel assigns Level 4 because four recognized spin difficulty
+    features are credited, including at least one of six mandatory feature types:
+    a difficult change of position on the same foot, a difficult exit, a clear change
+    of edge, rotations in both directions immediately following each other in an eligible
+    spin position, a clear increase of speed, or a difficult variation of the flying
+    entry.'
+step_level_phrases:
+  B: The technical panel assigns Basic Level because the sequence does not contain
+    the minimum variety of difficult turns and steps required for Level 1.
+  '1': The technical panel assigns Level 1 because the sequence contains at least
+    five difficult turns and steps, with no turn or step type counted more than twice.
+  '2': 'The technical panel assigns Level 2 because the sequence contains at least
+    seven difficult turns and steps, with no type counted more than twice, and one
+    of three additional features: full-body rotations in both directions, sustained
+    use of body movements, or two combinations of three difficult turns performed
+    on different feet.'
+  '3': 'The technical panel assigns Level 3 because the sequence contains at least
+    nine difficult turns and steps, with no type counted more than twice, and two
+    of three additional features: full-body rotations in both directions, sustained
+    use of body movements, and two combinations of three difficult turns performed
+    on different feet.'
+  '4': 'The technical panel assigns Level 4 because the sequence contains at least
+    eleven difficult turns and steps, with no type counted more than twice and five
+    different difficult turn or step types performed in both rotational directions,
+    and includes all three additional features: full-body rotations covering at least
+    one third of the sequence pattern in each direction, body movements covering at
+    least one third of the pattern, and two combinations of three difficult turns
+    performed on different feet with continuous flow.'
+coarse:
+  jump:
+    visual_desc:
+    - 'A figure skater performs a jump: a quick spring into the air with one or more
+      fast rotations, landing backward on one foot.'
+  spin:
+    visual_desc:
+    - 'A figure skater performs a spin: rotating rapidly on the spot on one foot in
+      a held body position such as upright, sit or camel.'
+  sequence:
+    visual_desc:
+    - A figure skater performs a clearly identifiable step or choreographic sequence
+      that travels across the ice through connected turns, steps, or skating movements
+      in relation to the music.
+background:
+  visual_desc:
+  - The skater is gliding and doing transitions or crossovers, not performing a scored
+    technical element.

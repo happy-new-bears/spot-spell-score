@@ -1,0 +1,26 @@
+paths:
+  data_dir: data
+  feature_subdir_jump_spin: qwen_l5_s5
+  feature_subdir_sequence: qwen_l25_s25
+  annotation_subdir: predictions/spot_spell
+  gt_annotation_subdir: annotations
+  skeleton_subdir: skeleton_hrnet2d
+  gt_index: data/metadata/index_gt.csv
+  index: data/metadata/index_score.csv
+  out_dir: outputs/score
+  isu_sov_json: assets/isu_sov.json
+  top3_bv_mode: jump
+train:
+  epochs: 100
+  batch_size: 32
+  num_workers: 4
+  seed: 65537
+  device: cuda
+  limit_train_batches: 0
+optim:
+  lr: 0.0003
+  weight_decay: 0.0001
+  warmup_frac: 0.05
+  grad_clip: 1.0
+schedule:
+  val_every: 5

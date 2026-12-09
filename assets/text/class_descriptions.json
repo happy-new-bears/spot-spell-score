@@ -1,0 +1,1665 @@
+[
+  {
+    "fine_id": 0,
+    "name": "1A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns one and a half times in the air, and lands backward on one foot on an outside edge.",
+      "single Axel: phase-ordered — glides forward and steps onto a forward outside edge; jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward); turns one and a half times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 1,
+    "name": "1A+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns one and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 2,
+    "name": "1A+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns one and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 3,
+    "name": "1A+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns one and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 4,
+    "name": "1A+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns one and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 5,
+    "name": "1F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns once in the air, and lands backward on one foot on an outside edge.",
+      "single Flip: phase-ordered — glides backward toward the toe pick; taps the toe pick of the free foot into the ice and takes off from a back inside edge; turns once in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 6,
+    "name": "1F+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 7,
+    "name": "1F+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 8,
+    "name": "1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge.",
+      "single Loop: phase-ordered — glides backward on a back outside edge with the free leg crossed in front; springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot; turns once in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 9,
+    "name": "1Lz",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns once in the air, and lands backward on one foot on an outside edge.",
+      "single Lutz: phase-ordered — travels on a long backward glide on an outside edge; taps the toe pick of the free foot into the ice and takes off from the back outside edge; turns once in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 10,
+    "name": "1Lz+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 11,
+    "name": "1Lz+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 12,
+    "name": "1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge.",
+      "single Salchow: phase-ordered — swings into a deep back inside edge with the free leg coming around; jumps up from the back inside edge without any toe assist; turns once in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 13,
+    "name": "1S+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 14,
+    "name": "1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge.",
+      "single Toe Loop: phase-ordered — glides backward on one foot; taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot; turns once in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 15,
+    "name": "1T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 16,
+    "name": "2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge.",
+      "double Axel: phase-ordered — glides forward and steps onto a forward outside edge; jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward); turns two and a half times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 17,
+    "name": "2A+1Eu+1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 18,
+    "name": "2A+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 19,
+    "name": "2A+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 20,
+    "name": "2A+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 21,
+    "name": "2A+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 22,
+    "name": "2A+1T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 23,
+    "name": "2A+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 24,
+    "name": "2A+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 25,
+    "name": "2A+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 26,
+    "name": "2A+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 27,
+    "name": "2A+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 28,
+    "name": "2A+2T+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 29,
+    "name": "2A+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 30,
+    "name": "2A+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 31,
+    "name": "2A+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 32,
+    "name": "2A+3T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 33,
+    "name": "2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge.",
+      "double Flip: phase-ordered — glides backward toward the toe pick; taps the toe pick of the free foot into the ice and takes off from a back inside edge; turns twice in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 34,
+    "name": "2F+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 35,
+    "name": "2F+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 36,
+    "name": "2F+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 37,
+    "name": "2F+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 38,
+    "name": "2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge.",
+      "double Loop: phase-ordered — glides backward on a back outside edge with the free leg crossed in front; springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot; turns twice in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 39,
+    "name": "2Lo+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 40,
+    "name": "2Lo+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 41,
+    "name": "2Lz",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns twice in the air, and lands backward on one foot on an outside edge.",
+      "double Lutz: phase-ordered — travels on a long backward glide on an outside edge; taps the toe pick of the free foot into the ice and takes off from the back outside edge; turns twice in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 42,
+    "name": "2Lz+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 43,
+    "name": "2Lz+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 44,
+    "name": "2Lz+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 45,
+    "name": "2Lz+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 46,
+    "name": "2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge.",
+      "double Salchow: phase-ordered — swings into a deep back inside edge with the free leg coming around; jumps up from the back inside edge without any toe assist; turns twice in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 47,
+    "name": "2S+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 48,
+    "name": "2S+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 49,
+    "name": "2S+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 50,
+    "name": "2S+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 51,
+    "name": "2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge.",
+      "double Toe Loop: phase-ordered — glides backward on one foot; taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot; turns twice in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 52,
+    "name": "2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 53,
+    "name": "2T+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 54,
+    "name": "3A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge.",
+      "triple Axel: phase-ordered — glides forward and steps onto a forward outside edge; jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward); turns three and a half times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 55,
+    "name": "3A+1Eu+1F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 56,
+    "name": "3A+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 57,
+    "name": "3A+1Eu+3F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 58,
+    "name": "3A+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 59,
+    "name": "3A+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 60,
+    "name": "3A+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 61,
+    "name": "3A+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 62,
+    "name": "3A+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 63,
+    "name": "3A+4T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 64,
+    "name": "3F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge.",
+      "triple Flip: phase-ordered — glides backward toward the toe pick; taps the toe pick of the free foot into the ice and takes off from a back inside edge; turns three times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 65,
+    "name": "3F+1Eu+1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 66,
+    "name": "3F+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 67,
+    "name": "3F+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 68,
+    "name": "3F+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 69,
+    "name": "3F+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 70,
+    "name": "3F+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 71,
+    "name": "3F+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 72,
+    "name": "3F+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 73,
+    "name": "3F+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 74,
+    "name": "3F+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 75,
+    "name": "3F+2T+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 76,
+    "name": "3F+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 77,
+    "name": "3F+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 78,
+    "name": "3F+3Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 79,
+    "name": "3F+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 80,
+    "name": "3F+3T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 81,
+    "name": "3Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge.",
+      "triple Loop: phase-ordered — glides backward on a back outside edge with the free leg crossed in front; springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot; turns three times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 82,
+    "name": "3Lo+1Eu+1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 83,
+    "name": "3Lo+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 84,
+    "name": "3Lo+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 85,
+    "name": "3Lo+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 86,
+    "name": "3Lo+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 87,
+    "name": "3Lo+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 88,
+    "name": "3Lo+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 89,
+    "name": "3Lo+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 90,
+    "name": "3Lo+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 91,
+    "name": "3Lo+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 92,
+    "name": "3Lo+3Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 93,
+    "name": "3Lo+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 94,
+    "name": "3Lz",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge.",
+      "triple Lutz: phase-ordered — travels on a long backward glide on an outside edge; taps the toe pick of the free foot into the ice and takes off from the back outside edge; turns three times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 95,
+    "name": "3Lz+1Eu+1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 96,
+    "name": "3Lz+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 97,
+    "name": "3Lz+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 98,
+    "name": "3Lz+1Eu+3F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 99,
+    "name": "3Lz+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 100,
+    "name": "3Lz+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 101,
+    "name": "3Lz+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 102,
+    "name": "3Lz+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 103,
+    "name": "3Lz+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 104,
+    "name": "3Lz+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 105,
+    "name": "3Lz+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 106,
+    "name": "3Lz+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 107,
+    "name": "3Lz+2T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 108,
+    "name": "3Lz+3Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 109,
+    "name": "3Lz+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 110,
+    "name": "3Lz+3T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 111,
+    "name": "3Lz+3T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 112,
+    "name": "3Lz+4T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 113,
+    "name": "3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge.",
+      "triple Salchow: phase-ordered — swings into a deep back inside edge with the free leg coming around; jumps up from the back inside edge without any toe assist; turns three times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 114,
+    "name": "3S+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 115,
+    "name": "3S+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 116,
+    "name": "3S+1T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 117,
+    "name": "3S+2A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns two and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 118,
+    "name": "3S+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 119,
+    "name": "3S+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 120,
+    "name": "3S+2T+1Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 121,
+    "name": "3S+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 122,
+    "name": "3S+3Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 123,
+    "name": "3S+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 124,
+    "name": "3S+3T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 125,
+    "name": "3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge.",
+      "triple Toe Loop: phase-ordered — glides backward on one foot; taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot; turns three times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 126,
+    "name": "3T+1Eu+1S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 127,
+    "name": "3T+1Eu+2S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 128,
+    "name": "3T+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 129,
+    "name": "3T+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 130,
+    "name": "3T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 131,
+    "name": "3T+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 132,
+    "name": "3T+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 133,
+    "name": "4F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns four times in the air, and lands backward on one foot on an outside edge.",
+      "quadruple Flip: phase-ordered — glides backward toward the toe pick; taps the toe pick of the free foot into the ice and takes off from a back inside edge; turns four times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 134,
+    "name": "4F+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 135,
+    "name": "4F+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 136,
+    "name": "4Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns four times in the air, and lands backward on one foot on an outside edge.",
+      "quadruple Loop: phase-ordered — glides backward on a back outside edge with the free leg crossed in front; springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot; turns four times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 137,
+    "name": "4Lo+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 138,
+    "name": "4Lz",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns four times in the air, and lands backward on one foot on an outside edge.",
+      "quadruple Lutz: phase-ordered — travels on a long backward glide on an outside edge; taps the toe pick of the free foot into the ice and takes off from the back outside edge; turns four times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 139,
+    "name": "4Lz+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 140,
+    "name": "4Lz+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater travels on a long backward glide on an outside edge, taps the toe pick of the free foot into the ice and takes off from the back outside edge, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 141,
+    "name": "4S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns four times in the air, and lands backward on one foot on an outside edge.",
+      "quadruple Salchow: phase-ordered — swings into a deep back inside edge with the free leg coming around; jumps up from the back inside edge without any toe assist; turns four times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 142,
+    "name": "4S+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 143,
+    "name": "4S+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 144,
+    "name": "4S+2T+2Lo",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on a back outside edge with the free leg crossed in front, springs straight up from that back outside edge without a toe assist, taking off and landing on the same foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 145,
+    "name": "4S+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 146,
+    "name": "4T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge.",
+      "quadruple Toe Loop: phase-ordered — glides backward on one foot; taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot; turns four times in the air; and lands backward on one foot on an outside edge."
+    ]
+  },
+  {
+    "fine_id": 147,
+    "name": "4T+1Eu+1F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 148,
+    "name": "4T+1Eu+2F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 149,
+    "name": "4T+1Eu+3F",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by glides backward toward the toe pick, taps the toe pick of the free foot into the ice and takes off from a back inside edge, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 150,
+    "name": "4T+1Eu+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by continues directly from the backward outside landing edge of the preceding jump, takes off from that back outside edge without any toe-pick assistance, turns once in the air, and lands backward on the inside edge of the opposite foot immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 151,
+    "name": "4T+1T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns once in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 152,
+    "name": "4T+2T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns twice in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 153,
+    "name": "4T+3A",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides forward and steps onto a forward outside edge, jumps directly off that forward outside edge while still facing forward (the only jump taking off facing forward), turns three and a half times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 154,
+    "name": "4T+3S",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by swings into a deep back inside edge with the free leg coming around, jumps up from the back inside edge without any toe assist, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 155,
+    "name": "4T+3T",
+    "coarse": "jump",
+    "texts": [
+      "A figure skater glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns four times in the air, and lands backward on one foot on an outside edge immediately followed by glides backward on one foot, taps the toe pick of the free foot into the ice and springs off the back outside edge of the skating foot, turns three times in the air, and lands backward on one foot on an outside edge with no steps in between."
+    ]
+  },
+  {
+    "fine_id": 156,
+    "name": "CCSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position on one foot with the free leg extended backward and its knee higher than the hip, changes the spinning foot during the continuous spin, and re-establishes a camel position on the other foot. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 157,
+    "name": "CCSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position on one foot with the free leg extended backward and its knee higher than the hip, changes the spinning foot during the continuous spin, and re-establishes a camel position on the other foot. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 158,
+    "name": "CCSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position on one foot with the free leg extended backward and its knee higher than the hip, changes the spinning foot during the continuous spin, and re-establishes a camel position on the other foot. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 159,
+    "name": "CCSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position on one foot with the free leg extended backward and its knee higher than the hip, changes the spinning foot during the continuous spin, and re-establishes a camel position on the other foot. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 160,
+    "name": "CCoSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order, and changes the spinning foot during the spin, either together with or separately from a position change. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 161,
+    "name": "CCoSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order, and changes the spinning foot during the spin, either together with or separately from a position change. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 162,
+    "name": "CCoSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order, and changes the spinning foot during the spin, either together with or separately from a position change. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 163,
+    "name": "CCoSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order, and changes the spinning foot during the spin, either together with or separately from a position change. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 164,
+    "name": "CSSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 165,
+    "name": "CSSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 166,
+    "name": "CSSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 167,
+    "name": "CSSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 168,
+    "name": "CSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 169,
+    "name": "CSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 170,
+    "name": "CUSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright position on one foot with the skating leg extended or slightly bent, changes the spinning foot during the continuous spin, and re-establishes an upright position on the other foot. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 171,
+    "name": "CoSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin and, without changing the spinning foot, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 172,
+    "name": "CoSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters and maintains one continuous combination spin and, without changing the spinning foot, establishes all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 173,
+    "name": "FCCoSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands, and maintains one continuous combination spin while establishing all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order and changing the spinning foot, either together with or separately from a position change. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 174,
+    "name": "FCCoSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands, and maintains one continuous combination spin while establishing all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order and changing the spinning foot, either together with or separately from a position change. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 175,
+    "name": "FCCoSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands, and maintains one continuous combination spin while establishing all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order and changing the spinning foot, either together with or separately from a position change. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 176,
+    "name": "FCCoSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands, and maintains one continuous combination spin while establishing all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order and changing the spinning foot, either together with or separately from a position change. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 177,
+    "name": "FCSSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 178,
+    "name": "FCSSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position on one foot with the upper part of the skating leg at least parallel to the ice, changes the spinning foot during the continuous spin, and re-establishes a sit position on the other foot. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 179,
+    "name": "FCSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 180,
+    "name": "FCSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 181,
+    "name": "FCSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 182,
+    "name": "FCSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a camel position with the free leg extended backward and its knee higher than the hip, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 183,
+    "name": "FCoSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands, and maintains one continuous combination spin while establishing all three basic positions—camel, sit, and upright—for at least two revolutions each in no prescribed order without changing the spinning foot. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 184,
+    "name": "FSSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 185,
+    "name": "FSSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 186,
+    "name": "FSSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 187,
+    "name": "FSSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 188,
+    "name": "FUSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes an upright position with the skating leg extended or slightly bent, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 189,
+    "name": "FUSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes an upright position with the skating leg extended or slightly bent, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 190,
+    "name": "FUSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin with a clearly visible jump, lands in and establishes an upright position with the skating leg extended or slightly bent, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 191,
+    "name": "LSp1",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright layback position with the head and shoulders leaning backward and the back arched, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 1 because one recognized spin difficulty feature is credited, such as a difficult position variation, difficult entry or exit, clear change of edge, or clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 192,
+    "name": "LSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright layback position with the head and shoulders leaning backward and the back arched, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 193,
+    "name": "LSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright layback position with the head and shoulders leaning backward and the back arched, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 194,
+    "name": "LSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright layback position with the head and shoulders leaning backward and the back arched, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 195,
+    "name": "LSpB",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright layback position with the head and shoulders leaning backward and the back arched, and continues rotating on one foot without changing the basic position. The technical panel assigns Basic Level because no recognized spin difficulty feature is credited."
+    ]
+  },
+  {
+    "fine_id": 196,
+    "name": "SSp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 197,
+    "name": "SSp3",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 3 because three recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 198,
+    "name": "SSp4",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes a sit position with the upper part of the skating leg at least parallel to the ice, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 4 because four recognized spin difficulty features are credited, including at least one of six mandatory feature types: a difficult change of position on the same foot, a difficult exit, a clear change of edge, rotations in both directions immediately following each other in an eligible spin position, a clear increase of speed, or a difficult variation of the flying entry."
+    ]
+  },
+  {
+    "fine_id": 199,
+    "name": "USp2",
+    "coarse": "spin",
+    "texts": [
+      "A figure skater enters the spin, establishes an upright position with the skating leg extended or slightly bent, and continues rotating on one foot without changing the basic position. The technical panel assigns Level 2 because two recognized spin difficulty features are credited, such as difficult position variations, a difficult entry or exit, a clear change of edge, or a clear increase of speed."
+    ]
+  },
+  {
+    "fine_id": 200,
+    "name": "ChSq1",
+    "coarse": "sequence",
+    "texts": [
+      "A figure skater performs a clearly visible choreographic sequence in an unrestricted pattern, combining at least two different skating movements—such as spirals, arabesques, spread eagles, Ina Bauers, hydroblading, jumps of up to two revolutions, or spins—which may be linked by steps and turns."
+    ]
+  },
+  {
+    "fine_id": 201,
+    "name": "StSq1",
+    "coarse": "sequence",
+    "texts": [
+      "A figure skater performs a clearly identifiable step sequence that fully utilizes the ice surface, distributes difficult turns and steps—including twizzles, brackets, loops, counters, rockers, and choctaws—throughout the sequence, and follows the character of the music, with short musical stops permitted. The technical panel assigns Level 1 because the sequence contains at least five difficult turns and steps, with no turn or step type counted more than twice."
+    ]
+  },
+  {
+    "fine_id": 202,
+    "name": "StSq2",
+    "coarse": "sequence",
+    "texts": [
+      "A figure skater performs a clearly identifiable step sequence that fully utilizes the ice surface, distributes difficult turns and steps—including twizzles, brackets, loops, counters, rockers, and choctaws—throughout the sequence, and follows the character of the music, with short musical stops permitted. The technical panel assigns Level 2 because the sequence contains at least seven difficult turns and steps, with no type counted more than twice, and one of three additional features: full-body rotations in both directions, sustained use of body movements, or two combinations of three difficult turns performed on different feet."
+    ]
+  },
+  {
+    "fine_id": 203,
+    "name": "StSq3",
+    "coarse": "sequence",
+    "texts": [
+      "A figure skater performs a clearly identifiable step sequence that fully utilizes the ice surface, distributes difficult turns and steps—including twizzles, brackets, loops, counters, rockers, and choctaws—throughout the sequence, and follows the character of the music, with short musical stops permitted. The technical panel assigns Level 3 because the sequence contains at least nine difficult turns and steps, with no type counted more than twice, and two of three additional features: full-body rotations in both directions, sustained use of body movements, and two combinations of three difficult turns performed on different feet."
+    ]
+  },
+  {
+    "fine_id": 204,
+    "name": "StSq4",
+    "coarse": "sequence",
+    "texts": [
+      "A figure skater performs a clearly identifiable step sequence that fully utilizes the ice surface, distributes difficult turns and steps—including twizzles, brackets, loops, counters, rockers, and choctaws—throughout the sequence, and follows the character of the music, with short musical stops permitted. The technical panel assigns Level 4 because the sequence contains at least eleven difficult turns and steps, with no type counted more than twice and five different difficult turn or step types performed in both rotational directions, and includes all three additional features: full-body rotations covering at least one third of the sequence pattern in each direction, body movements covering at least one third of the pattern, and two combinations of three difficult turns performed on different feet with continuous flow."
+    ]
+  }
+]

@@ -69,6 +69,6 @@ def load_atom_matrix(path: str | Path, expected_k: int) -> torch.Tensor:
     arr = np.load(Path(path)).astype("float32")
     assert arr.ndim == 2, f"atom matrix must be 2-D, got shape {arr.shape}"
     assert arr.shape[0] == expected_k, (
-        f"atom matrix rows {arr.shape[0]} != num fine classes {expected_k}; rebuild with scripts/01b_build_atom_matrix.py"
+        f"atom matrix rows {arr.shape[0]} != num fine classes {expected_k}; rebuild with spot_spell/vlm_tal/atoms.py"
     )
     return torch.from_numpy(arr)

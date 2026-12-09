@@ -217,6 +217,6 @@ runtime.py                # resource paths and stage orchestration
 configs/                  # Spot + Spell and Score configurations
 spot_spell/               # localization and exact naming
 score/                    # scoring, training pairs, and exemplar loading
-assets/                   # class descriptions, labels, atom definitions, ISU table
+assets/                   # class descriptions, labels, atom definitions
 ```
 

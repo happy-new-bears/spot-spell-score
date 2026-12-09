@@ -79,7 +79,6 @@ def score_config(args, predictions=None):
             else "predictions/spot_spell",
             "gt_annotation_subdir": "annotations",
             "out_dir": str(args.output_dir / "score"),
-            "isu_sov_json": str(ROOT / "assets/isu_sov.json"),
         }
     )
     cfg["train"]["device"] = args.device

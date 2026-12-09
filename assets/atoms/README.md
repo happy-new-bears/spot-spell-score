@@ -16,4 +16,4 @@ Jump and spin classes use these attributes. Sequence rows are zero, so their tex
 
 The learned prototype is `normalize(text_prototype + alpha * atom_row @ atom_patch)`, with `alpha = 0.1` and a trainable `[19, 2048]` patch table. The patch table is initialized to zero and its trained values are included in `checkpoints/spot_spell.pt`.
 
-`atoms.py` and `normalization.py` define the class-name parsing and matrix construction.
+`spot_spell/vlm_tal/atoms.py` and `spot_spell/vlm_tal/normalize.py` define the class-name parsing and matrix construction.

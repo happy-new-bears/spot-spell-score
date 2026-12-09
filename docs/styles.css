@@ -291,7 +291,6 @@ p { margin: 0; }
 @keyframes grow { from { transform: scaleX(0); } }
 @keyframes sticker { 0% { transform: scale(1); } 40% { transform: scale(1.18) rotate(-3deg); } 100% { transform: none; } }
 .note { margin-top: 10px; font-size: var(--t-small); color: var(--ink-2); }
-.note .judges { color: var(--spell-deep); font-weight: 800; }
 
 /* Score */
 .eq { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px 8px; }
@@ -314,7 +313,7 @@ p { margin: 0; }
 }
 .slot .nm { font: 600 17px/1.2 var(--font-display); }
 .slot .sc { font-weight: 800; font-size: var(--t-body); }
-.slot .of { font-size: 12px; color: var(--muted); font-weight: 700; }
+.slot .ty { justify-self: start; padding: 1px 8px; border-radius: var(--r-pill); font-size: 12px; font-weight: 800; background: var(--sunken); color: var(--ink-2); }
 .slot.filled { border: 0; background: var(--surface); box-shadow: 0 0 0 2px var(--line) inset, 0 4px 0 var(--line); }
 .slot.filled.drop { animation: drop .55s var(--ease-spring) both; }
 @keyframes drop { from { opacity: 0; transform: translateY(-22px) scale(.9); } }
@@ -324,7 +323,6 @@ p { margin: 0; }
 }
 .total .lbl { font-size: 12px; font-weight: 800; color: #b8c6dc; }
 .total .big { font: 600 32px/1 var(--font-display); }
-.total .of { font-size: 12px; color: #b8c6dc; font-weight: 700; }
 .total.bump .big { animation: bump .45s var(--ease-spring); }
 @keyframes bump { 40% { transform: scale(1.08); color: var(--score); } }
 

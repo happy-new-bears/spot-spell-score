@@ -194,10 +194,12 @@ function renderSpell(k, animate) {
   const card = $("cardSpell");
   if (k < 0) {
     $("spellBody").innerHTML = waitHTML("Waiting for a spotted interval");
+    $("spellAside").textContent = "";
     card.classList.remove("live");
     return;
   }
   const e = P.elements[k];
+  $("spellAside").textContent = TYPE[e.type];
   const rows = e.candidates.map((c, i) => `
     <div class="cand${i === 0 ? " top" : ""}" style="--k:${i}">
       <span class="nm">${esc(c.name)}</span>
@@ -207,8 +209,7 @@ function renderSpell(k, animate) {
   const bv = e.weighted
     ? `Base value <b class="num">${fmt(e.bv)}</b>, weighted over the top three names.`
     : `Base value <b class="num">${fmt(e.bv)}</b> from the ISU table.`;
-  const judges = e.official_name !== e.name ? `<br>Judges' call: <span class="judges">${esc(e.official_name)}</span>` : "";
-  $("spellBody").innerHTML = `<div class="cands${animate ? " go" : ""}">${rows}</div><p class="note">${bv}${judges}</p>`;
+  $("spellBody").innerHTML = `<div class="cands${animate ? " go" : ""}">${rows}</div><p class="note">${bv}</p>`;
   card.classList.add("live");
 }
 
@@ -227,7 +228,7 @@ function renderScore(k, animate) {
   if (e.factor !== 1) eq += op("×") + term(e.factor.toFixed(1), "second half");
   eq += op("+") + term(signed(e.goe_points), `GOE, grade ${signed(e.goe)}`, true);
   $("scoreBody").innerHTML = `<div class="eq${animate ? " go" : ""}">${eq}</div>
-    <div class="result${animate ? " go" : ""}"><span class="big num">${fmt(e.score)}</span><span class="vs">Judges <span class="num">${fmt(e.official_score)}</span></span></div>`;
+    <div class="result${animate ? " go" : ""}"><span class="big num">${fmt(e.score)}</span><span class="vs">element score</span></div>`;
   card.classList.add("live");
 }
 
@@ -255,7 +256,7 @@ function buildProgram() {
   const total = document.createElement("div");
   total.className = "total";
   total.id = "total";
-  total.innerHTML = '<span class="lbl">Our TES</span><span class="big num" id="tes">0.00</span><span class="of">Judges <span class="num" id="tesJ">0.00</span></span>';
+  total.innerHTML = '<span class="lbl">TES</span><span class="big num" id="tes">0.00</span>';
   sheet.appendChild(total);
 }
 
@@ -263,16 +264,15 @@ function fillSlot(k, animate) {
   const e = P.elements[k];
   const s = slots[k];
   s.className = "slot filled" + (animate ? " drop" : "");
-  s.innerHTML = `<span class="nm">${esc(e.name)}</span><span class="sc num">${fmt(e.score)}</span><span class="of">Judges <span class="num">${fmt(e.official_score)}</span></span>`;
+  s.innerHTML = `<span class="ty ${e.type}">${TYPE[e.type]}</span><span class="nm">${esc(e.name)}</span><span class="sc num">${fmt(e.score)}</span>`;
   segs[k].classList.add("done");
   if (animate && sheet.scrollWidth > sheet.clientWidth) sheet.scrollTo({ left: s.offsetLeft - 8, behavior: "smooth" });
 }
 
 function updateTotal(animate) {
-  let ours = 0, judges = 0;
-  committed.forEach((c, k) => { if (c) { ours += P.elements[k].score; judges += P.elements[k].official_score; } });
+  let ours = 0;
+  committed.forEach((c, k) => { if (c) ours += P.elements[k].score; });
   $("tes").textContent = fmt(ours);
-  $("tesJ").textContent = fmt(judges);
   const t = $("total");
   if (animate) { t.classList.remove("bump"); void t.offsetWidth; t.classList.add("bump"); }
 }

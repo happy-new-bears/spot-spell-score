@@ -5,6 +5,13 @@ const FAST = 2;          // playback rate between elements
 const INTRO = 4;         // seconds of skating shown before the first element
 const LEAD = 1.2;        // seconds of normal speed before an element starts
 const TYPE = { jump: "Jump", spin: "Spin", sequence: "Step sequence" };
+// Small glyphs for the coarse class: a take-off arc, a turn, a zigzag of steps.
+const GLYPH = {
+  jump: '<path d="M3 15C5 6 15 6 17 15"/><path d="M14.3 13.6 17 15l1-2.9"/>',
+  spin: '<path d="M16 10a6 6 0 1 1-1.8-4.3"/><path d="M14.6 2.6 14.2 5.9l3.2.3"/>',
+  sequence: '<path d="M2 13l4-6 4 6 4-6 4 6"/>',
+};
+const glyph = (t) => `<svg class="gl" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${GLYPH[t]}</svg>`;
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const fmt = (x) => x.toFixed(2);
@@ -281,7 +288,7 @@ function fillSlot(k, animate) {
   const e = P.elements[k];
   const s = slots[k];
   s.className = "slot filled" + (animate ? " drop" : "");
-  s.innerHTML = `<span class="ty ${e.type}">${TYPE[e.type]}</span><span class="nm">${esc(e.name)}</span><span class="sc num">${fmt(e.score)}</span>`;
+  s.innerHTML = `<span class="ty ${e.type}">${glyph(e.type)}${e.type === "sequence" ? "Sequence" : TYPE[e.type]}</span><span class="nm">${esc(e.name)}</span><span class="sc num">${fmt(e.score)}</span>`;
   segs[k].classList.add("done");
   if (animate && sheet.scrollWidth > sheet.clientWidth) sheet.scrollTo({ left: s.offsetLeft - 8, behavior: "smooth" });
 }

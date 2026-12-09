@@ -377,7 +377,41 @@ p { margin: 0; }
 .region.on { opacity: 1; transform: none; }
 .fig.narrow button { max-width: 760px; margin-inline: auto; }
 .fig figcaption { margin-top: 12px; font-size: var(--t-small); color: var(--muted); max-width: 80ch; }
-.sub { margin-top: 64px; }
+.sub { margin-top: 72px; }
+/* Naming: two parts beside figure (a)/(b); selecting a part highlights its panel and plays its sketch. */
+.naming { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: start; margin-top: 24px; }
+.naming .fig { margin: 0; position: sticky; top: 96px; }
+.parts { display: grid; gap: 20px; }
+.part {
+  --c: var(--spell); --c-edge: var(--spell-edge);
+  padding: 22px 22px 24px; border-radius: var(--r-md); background: var(--ice); cursor: pointer;
+  transition: box-shadow .2s var(--ease-out), transform .2s var(--ease-spring), background-color .2s;
+}
+.part:hover { box-shadow: 0 0 0 2px var(--edge) inset; }
+.part[aria-pressed="true"] { background: var(--surface); box-shadow: 0 0 0 3px var(--c) inset, 0 5px 0 var(--c-edge); transform: translateY(-3px); }
+.part-h { display: flex; align-items: center; gap: 12px; }
+.tag { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--spell-tint); color: var(--spell-deep); font: 600 var(--t-body)/1 var(--font-display); }
+.part p { margin-top: 10px; color: var(--ink-2); }
+.viz { margin-top: 16px; padding: 14px 16px; border-radius: var(--r-sm); background: var(--surface); }
+.part[aria-pressed="true"] .viz { background: var(--ice); }
+.viz.fov { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 14px; }
+.viz .lbl { font-size: var(--t-small); font-weight: 700; color: var(--muted); white-space: nowrap; }
+.toks { display: grid; gap: 4px; height: 18px; }
+.toks.ctx { grid-template-columns: repeat(4, 1fr); }
+.toks.det { grid-template-columns: repeat(20, 1fr); }
+.toks i { border-radius: 4px; background: var(--edge); }
+.toks.det i { background: var(--spell); border-radius: 3px; }
+.part[aria-pressed="true"] .toks.det i { animation: tok .35s var(--ease-spring) both; animation-delay: calc(var(--k) * 45ms); }
+@keyframes tok { from { opacity: 0; transform: translateY(8px) scaleY(.3); } }
+.viz.atom svg { display: block; width: 100%; height: 104px; }
+.viz.atom text { font: 600 16px var(--font-display); fill: var(--ink); }
+.arrow { transform-origin: 24px 72px; transform-box: view-box; transition: transform .7s var(--ease-spring); }
+.part[aria-pressed="true"] .arrow.a2 { transform: rotate(-9deg); }
+.part[aria-pressed="true"] .arrow.a3 { transform: rotate(9deg); }
+.region[data-part] { --c: var(--spell-edge); }
+/* The panels span the full width, so the canvas keeps an 8px margin for their outline. */
+.naming-fig .fig-canvas { padding: 8px; }
+.naming-fig .region { left: 0; width: 100%; top: calc(var(--y0) * (100% - 16px)); height: calc((var(--y1) - var(--y0)) * (100% - 16px) + 16px); }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 20px; }
 .pair p { color: var(--ink-2); }
 .pair strong { color: var(--ink); }
@@ -434,7 +468,8 @@ dialog.zoom button { position: sticky; top: 0; float: right; margin-bottom: 8px;
   .links { display: none; }
   .hero { padding: 48px 0 28px; }
   .player { padding: 12px; gap: 14px; }
-  .steps, .pair, .links-grid { grid-template-columns: minmax(0, 1fr); }
+  .steps, .pair, .links-grid, .naming { grid-template-columns: minmax(0, 1fr); }
+  .naming .fig { position: static; }
   .sheet { grid-template-columns: repeat(7, 112px) 150px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; }
   .slot { min-height: 76px; scroll-snap-align: start; }
   .total { grid-column: auto; display: grid; grid-template-columns: none; }

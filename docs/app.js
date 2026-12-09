@@ -112,22 +112,25 @@ document.querySelectorAll(".title .w").forEach((w) => {
   w.addEventListener("click", (e) => { bubbles(e.clientX, e.clientY, w.dataset.stage); delete w.dataset.busy; actOut(w); });
 });
 
-/* ── Method: selecting a step highlights its stage in the framework figure ── */
-const steps = [...document.querySelectorAll(".step[data-stage]")];
-const figure = $("frameworkFig");
-let stepTimer = 0;
-function focusStage(stage) {
-  clearTimeout(stepTimer);
-  for (const s of steps) s.setAttribute("aria-pressed", s.dataset.stage === stage);
-  figure.querySelectorAll(".region").forEach((r) => r.classList.toggle("on", r.dataset.stage === stage));
-  figure.classList.toggle("focus", Boolean(stage));
-  if (stage) stepTimer = setTimeout(() => focusStage(null), 6000);
+/* ── Method: selecting a card highlights its panel in the figure next to it ── */
+function linkFigure(cards, fig, key) {
+  let timer = 0;
+  function focus(value) {
+    clearTimeout(timer);
+    for (const c of cards) c.setAttribute("aria-pressed", c.dataset[key] === value);
+    fig.querySelectorAll(".region").forEach((r) => r.classList.toggle("on", r.dataset[key] === value));
+    fig.classList.toggle("focus", Boolean(value));
+    if (value) timer = setTimeout(() => focus(null), 6000);
+  }
+  for (const c of cards) {
+    const pick = () => focus(c.getAttribute("aria-pressed") === "true" ? null : c.dataset[key]);
+    c.addEventListener("click", pick);
+    c.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+  }
+  return focus;
 }
-for (const s of steps) {
-  const pick = () => focusStage(s.getAttribute("aria-pressed") === "true" ? null : s.dataset.stage);
-  s.addEventListener("click", pick);
-  s.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
-}
+const focusStage = linkFigure([...document.querySelectorAll(".step[data-stage]")], $("frameworkFig"), "stage");
+linkFigure([...document.querySelectorAll(".part[data-part]")], $("namingFig"), "part");
 
 const stageDots = [...document.querySelectorAll(".dots button")];
 for (const d of stageDots) {

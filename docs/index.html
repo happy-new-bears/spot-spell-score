@@ -106,13 +106,32 @@
 
         <div class="sub">
           <h3>Naming an element exactly</h3>
-          <div class="pair">
-            <p><strong>Temporal Foveation.</strong> The decisive evidence, such as a single rotation, can be shorter than the resolution of program-level features. Foveation re-reads each spotted jump and spin with dense detail tokens aligned to the same time axis.</p>
-            <p><strong>Atom Patch.</strong> The 205 names share components and ordinal relations: jump types, rotation counts, spin positions and levels. Shared atom vectors inject this structure into the name prototypes.</p>
+          <div class="naming">
+            <div class="parts">
+              <article class="part" data-part="a" role="button" tabindex="0" aria-pressed="false" aria-controls="naming-canvas">
+                <div class="part-h"><span class="tag" aria-hidden="true">a</span><h3>Temporal Foveation</h3></div>
+                <p>A single rotation can be briefer than the resolution of program-level features. Foveation re-reads each spotted jump and spin with detail tokens on the same time axis and pools them into one element embedding.</p>
+                <div class="viz fov" aria-hidden="true">
+                  <span class="lbl">Context, 1 token/s</span><span class="toks ctx"><i></i><i></i><i></i><i></i></span>
+                  <span class="lbl">Detail, 5 tokens/s</span><span class="toks det"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i><i style="--k:12"></i><i style="--k:13"></i><i style="--k:14"></i><i style="--k:15"></i><i style="--k:16"></i><i style="--k:17"></i><i style="--k:18"></i><i style="--k:19"></i></span>
+                </div>
+              </article>
+              <article class="part" data-part="b" role="button" tabindex="0" aria-pressed="false" aria-controls="naming-canvas">
+                <div class="part-h"><span class="tag" aria-hidden="true">b</span><h3>Atom Patch</h3></div>
+                <p>The descriptions of 2A and 3A differ by one phrase, so their text prototypes are nearly parallel. One learnable vector per atom, such as rotation count, is added in proportion to the count, and the one-rotation gap becomes a visible angle.</p>
+                <div class="viz atom" aria-hidden="true">
+                  <svg viewBox="0 0 260 96">
+                    <circle cx="24" cy="72" r="4" fill="var(--ink)"/>
+                    <g class="arrow a2"><line x1="24" y1="72" x2="186" y2="49.4" stroke="var(--spell-edge)" stroke-width="4" stroke-linecap="round"/><path d="M196 48 184.9 55.6 183.3 43.7z" fill="var(--spell-edge)"/><text x="206" y="46">2A</text></g>
+                    <g class="arrow a3"><line x1="24" y1="72" x2="186" y2="56.9" stroke="var(--ink-2)" stroke-width="4" stroke-linecap="round"/><path d="M196 56 184.6 63.1 183.5 51.1z" fill="var(--ink-2)"/><text x="206" y="62">3A</text></g>
+                  </svg>
+                </div>
+              </article>
+            </div>
+            <figure class="fig framework naming-fig" id="namingFig">
+              <button type="button" data-zoom="assets/images/temporal-foveation-atom-patch.webp" aria-label="Enlarge the Temporal Foveation and Atom Patch figure"><span class="fig-canvas" id="naming-canvas"><img src="assets/images/temporal-foveation-atom-patch.webp" width="2257" height="2041" loading="lazy" alt="(a) Temporal Foveation aligns context and detail tokens on one time axis. (b) The Atom Patch refines text prototypes with shared compositional and ordinal attributes."><span class="region" data-part="a" style="--y0:0.0000;--y1:0.3567"></span><span class="region" data-part="b" style="--y0:0.3714;--y1:1.0000"></span></span></button>
+            </figure>
           </div>
-          <figure class="fig narrow">
-            <button type="button" data-zoom="assets/images/temporal-foveation-atom-patch.webp" aria-label="Enlarge the Temporal Foveation and Atom Patch figure"><img src="assets/images/temporal-foveation-atom-patch.webp" width="2257" height="2041" loading="lazy" alt="Temporal Foveation aligns context and detail tokens on one time axis. The Atom Patch refines text prototypes with shared compositional and ordinal attributes."></button>
-          </figure>
         </div>
       </div>
     </section>

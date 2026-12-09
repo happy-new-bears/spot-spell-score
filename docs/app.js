@@ -91,7 +91,7 @@ fetch("site.json")
         name.rel = "noopener";
       }
       item.appendChild(name);
-      const markers = (author.affiliations || []).join(",") + (author.equal_contribution ? "*" : "");
+      const markers = (site.affiliations.length > 1 ? (author.affiliations || []).join(",") : "") + (author.equal_contribution ? "*" : "");
       if (markers) {
         const marker = document.createElement("sup");
         marker.textContent = markers;
@@ -114,6 +114,17 @@ fetch("site.json")
     if (site.authors.some((author) => author.equal_contribution)) {
       const line = document.createElement("p");
       line.textContent = "* Equal contribution";
+      affiliations.appendChild(line);
+    }
+    if (site.emails && site.emails.length) {
+      const line = document.createElement("p");
+      line.className = "paper-emails";
+      for (const address of site.emails) {
+        const link = document.createElement("a");
+        link.href = "mailto:" + address;
+        link.textContent = address;
+        line.appendChild(link);
+      }
       affiliations.appendChild(line);
     }
     affiliations.hidden = affiliations.children.length === 0;

@@ -45,6 +45,9 @@ p { margin-bottom: 1.1em; }
 .paper-authors sup { font-size: 12px; margin-left: 3px; }
 .paper-affiliations { margin-bottom: 12px; font-size: 16px; color: var(--muted); }
 .paper-affiliations p { margin-bottom: 3px; }
+.paper-emails { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; padding-top: 10px; }
+.paper-emails a { font-size: 14px; text-decoration: none; color: var(--muted); }
+.paper-emails a:hover { color: var(--spot); text-decoration: underline; }
 .paper-venue { margin: 16px 0; color: var(--spot); font-weight: 650; }
 .resource-pills { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 26px 0 30px; }
 .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 43px; padding: 8px 23px; border: 1px solid #d9e2eb; border-radius: 100px; background: white; color: var(--ink); font-size: 14px; line-height: 1.4; font-weight: 600; text-decoration: none; transition: border-color .15s, background .15s; }

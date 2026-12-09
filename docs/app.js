@@ -44,6 +44,19 @@ document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("clic
 $("zoomClose").addEventListener("click", () => zoom.close());
 zoom.addEventListener("click", (e) => { if (e.target === zoom) zoom.close(); });
 
+/* Fill the nav link of the section in view. */
+const navLinks = [...document.querySelectorAll(".links a")];
+const navTargets = navLinks.map((a) => document.querySelector(a.hash));
+function spy() {
+  const line = scrollY + innerHeight * 0.4;
+  let k = -1;
+  navTargets.forEach((s, i) => { if (s && s.offsetTop <= line) k = i; });
+  navLinks.forEach((a, i) => a.classList.toggle("on", i === k));
+}
+addEventListener("scroll", spy, { passive: true });
+addEventListener("resize", spy);
+spy();
+
 /* ── Title: each word acts out its verb ── */
 const COLORS = { spot: "--spot", spell: "--spell", score: "--score" };
 const SPELLS = [[["3Lz+3T", 81], ["3Lz+2T", 16], ["3Lz+4T", 3]], [["2A", 93], ["1A", 5], ["2F", 2]], [["3Lz+2T", 42], ["2Lz+3T", 42], ["3Lz+1T", 17]]];
@@ -114,6 +127,20 @@ for (const s of steps) {
   const pick = () => focusStage(s.getAttribute("aria-pressed") === "true" ? null : s.dataset.stage);
   s.addEventListener("click", pick);
   s.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+}
+
+const stageDots = [...document.querySelectorAll(".dots button")];
+for (const d of stageDots) {
+  d.addEventListener("click", () => {
+    $("method").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth" });
+    focusStage(d.dataset.stage);
+  });
+}
+let liveStage = null;
+function setLive(stage) {
+  if (stage === liveStage) return;
+  liveStage = stage;
+  for (const d of stageDots) d.classList.toggle("live", d.dataset.stage === stage);
 }
 
 /* ── Live demo ── */
@@ -252,6 +279,7 @@ function activeAt(t) { return P.elements.findIndex((e) => t >= e.start && t < e.
 /* Bring every card, the sheet and the timeline in line with time t, without animation. */
 function syncTo(t) {
   clearTimers();
+  setLive(null);
   $("hold").classList.remove("on");
   if (mode === "hold") { beatK = -1; mode = "paused"; }
   committed = P.elements.map((e) => e.end <= t);
@@ -287,6 +315,7 @@ function start() {
 
 function stop(byUser) {
   if (byUser) userPaused = true;
+  setLive(null);
   if (mode === "hold") finishBeat();
   video.pause();
   mode = byUser ? "paused" : "idle";
@@ -306,9 +335,10 @@ function beat(k) {
   renderSpot(k, 1);
   shown = k;
   renderSpell(k, true);
+  setLive("spell");
   $("scoreBody").innerHTML = waitHTML("Looking up the base value");
-  later(1400, () => renderScore(k, true));
-  later(3000, () => { committed[k] = true; fillSlot(k, true); updateTotal(true); });
+  later(1400, () => { renderScore(k, true); setLive("score"); });
+  later(3000, () => { committed[k] = true; fillSlot(k, true); updateTotal(true); setLive(null); });
   later(3700, () => {
     $("hold").classList.remove("on");
     beatK = -1;
@@ -341,6 +371,7 @@ function tick() {
   if (crossed >= 0) { segs[crossed].style.setProperty("--p", 1); setPose("hold"); beat(crossed); return; }
 
   segs.forEach((s, j) => s.classList.toggle("now", j === k));
+  setLive(k >= 0 ? "spot" : null);
   if (k >= 0) {
     const e = P.elements[k];
     const p = (t - e.start) / (e.end - e.start);

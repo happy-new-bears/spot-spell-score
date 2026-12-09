@@ -31,7 +31,7 @@
 
   <header class="bar" id="bar">
     <nav class="wrap bar-in" aria-label="Main">
-      <a class="mark" href="#top"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>Spot, Spell, Score</a>
+      <div class="mark"><span class="dots" role="group" aria-label="Stages: show one in the method figure"><button type="button" data-stage="spot" data-label="Spot" aria-label="Spot: show it in the method figure"></button><button type="button" data-stage="spell" data-label="Spell" aria-label="Spell: show it in the method figure"></button><button type="button" data-stage="score" data-label="Score" aria-label="Score: show it in the method figure"></button></span><a href="#top">Spot, Spell, Score</a></div>
       <div class="links"><a href="#demo">Demo</a><a href="#method">Method</a><a href="#results">Results</a><a href="#code">Code</a></div>
     </nav>
   </header>
@@ -39,7 +39,7 @@
   <main id="top">
     <section class="hero wrap" aria-labelledby="title">
       <h1 class="title" id="title"><span class="w" data-stage="spot" style="--i:0">Spot<span class="comma">,</span></span> <span class="w" data-stage="spell" style="--i:1">Spell<span class="comma">,</span></span> <span class="w" data-stage="score" style="--i:2">Score</span></h1>
-      <p class="subtitle">Rule-Aligned Fine-Grained Figure Skating Assessment</p>
+      <p class="subtitle"><span class="nb">Rule-Aligned</span> <span class="nb">Fine-Grained</span><br> Figure Skating Assessment</p>
       <div class="people">
         <p class="authors">Han Hu, Dongheng Lin, Jianbo Jiao</p>
         <p class="affil">The MIx Group, School of Computer Science, University of Birmingham, UK</p>
@@ -102,7 +102,6 @@
         </div>
         <figure class="fig framework" id="frameworkFig">
           <button type="button" data-zoom="assets/images/framework.webp" aria-label="Enlarge the framework figure"><span class="fig-canvas" id="framework"><img src="assets/images/framework.webp" width="2389" height="1114" loading="lazy" alt="Framework: frozen video-language features feed Spot; Spell uses Temporal Foveation and the Atom Patch; Score combines base-value lookup with reference-based execution grading. A separate audio-visual branch predicts PCS."><span class="region" data-stage="spot" style="left:31.27%;top:0.00%;width:17.33%;height:66.07%"></span><span class="region" data-stage="spell" style="left:49.64%;top:0.00%;width:19.34%;height:66.07%"></span><span class="region" data-stage="score" style="left:68.82%;top:0.00%;width:31.18%;height:66.07%"></span></span></button>
-          <figcaption>The technical branch follows Spot, Spell and Score. A separate audio-visual branch with an explicit rhythm representation predicts the program component score.</figcaption>
         </figure>
 
         <div class="sub">

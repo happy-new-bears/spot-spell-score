@@ -52,9 +52,26 @@ function spy() {
   let k = -1;
   navTargets.forEach((s, i) => { if (s && s.offsetTop <= line) k = i; });
   navLinks.forEach((a, i) => a.classList.toggle("on", i === k));
+  placeSlide(k);
 }
+const slide = document.querySelector(".links .slide");
+let slideAt = -2;
+function placeSlide(k, force) {
+  if (k === slideAt && !force) return;
+  slideAt = k;
+  if (k < 0) { slide.classList.remove("on"); return; }
+  const a = navLinks[k];
+  // Coming out of hiding, appear in place; afterwards, slide between links.
+  const jump = !slide.classList.contains("on");
+  if (jump) slide.style.transition = "none";
+  slide.style.width = a.offsetWidth + "px";
+  slide.style.transform = `translateX(${a.offsetLeft}px)`;
+  if (jump) { void slide.offsetWidth; slide.style.transition = ""; }
+  slide.classList.add("on");
+}
+document.fonts.ready.then(() => placeSlide(slideAt, true));
 addEventListener("scroll", spy, { passive: true });
-addEventListener("resize", spy);
+addEventListener("resize", () => { spy(); placeSlide(slideAt, true); });
 spy();
 
 /* ── Title: each word acts out its verb ── */
@@ -288,7 +305,7 @@ function renderReport(animate) {
   const rows = P.elements.map((e, k) => `
     <tr style="--k:${k}">
       <td class="n">${k + 1}</td>
-      <td class="l"><span class="ty ${e.type}">${TYPE[e.type]}</span></td>
+      <td class="l">${TYPE[e.type]}</td>
       <th scope="row">${esc(e.name)}${e.official_name !== e.name ? `<small>Official: ${esc(e.official_name)}</small>` : ""}</th>
       <td class="num">${fmt(e.effective_bv)}</td>
       <td class="num">${signed(e.goe_points)}</td>

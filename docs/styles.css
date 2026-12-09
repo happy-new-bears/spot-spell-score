@@ -398,7 +398,8 @@ p { margin: 0; }
 .fig figcaption { margin-top: 12px; font-size: var(--t-small); color: var(--muted); max-width: 80ch; }
 .sub { margin-top: 72px; }
 /* Naming: two parts beside figure (a)/(b); selecting a part highlights its panel and plays its sketch. */
-.naming { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: start; margin-top: 24px; }
+/* Centred: where the text column runs taller than the figure, the figure sits in its middle. */
+.naming { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 28px; align-items: center; margin-top: 24px; }
 .naming .fig { margin: 0; position: sticky; top: 96px; }
 .parts { display: grid; gap: 16px; }
 .part {

@@ -1,0 +1,970 @@
+[
+ {
+  "video": "assets/videos/program_46.mp4",
+  "poster": "assets/images/program_46.webp",
+  "event": "World Championships 2019",
+  "category": "Women",
+  "duration": 171.0,
+  "tes": 33.55,
+  "official_tes": 32.35,
+  "elements": [
+   {
+    "type": "jump",
+    "start": 21.51,
+    "end": 25.92,
+    "candidates": [
+     {
+      "name": "3Lz+3T",
+      "prob": 0.81,
+      "bv": 10.1
+     },
+     {
+      "name": "3Lz+2T",
+      "prob": 0.159,
+      "bv": 7.2
+     },
+     {
+      "name": "3Lz+4T",
+      "prob": 0.031,
+      "bv": 15.4
+     }
+    ],
+    "name": "3Lz+3T",
+    "official_name": "3Lz+3T",
+    "weighted": true,
+    "bv": 9.81,
+    "residual": -0.4,
+    "factor": 1.0,
+    "effective_bv": 9.41,
+    "goe": -1.69,
+    "goe_points": -1.02,
+    "score": 8.39,
+    "official_score": 10.94
+   },
+   {
+    "type": "jump",
+    "start": 38.12,
+    "end": 41.54,
+    "candidates": [
+     {
+      "name": "2A",
+      "prob": 0.928,
+      "bv": 3.3
+     },
+     {
+      "name": "1A",
+      "prob": 0.05,
+      "bv": 1.1
+     },
+     {
+      "name": "2F",
+      "prob": 0.022,
+      "bv": 1.8
+     }
+    ],
+    "name": "2A",
+    "official_name": "2A",
+    "weighted": true,
+    "bv": 3.16,
+    "residual": -0.04,
+    "factor": 1.0,
+    "effective_bv": 3.12,
+    "goe": 2.35,
+    "goe_points": 0.73,
+    "score": 3.86,
+    "official_score": 1.91
+   },
+   {
+    "type": "spin",
+    "start": 45.8,
+    "end": 62.14,
+    "candidates": [
+     {
+      "name": "CCoSp4",
+      "prob": 0.935,
+      "bv": 3.5
+     },
+     {
+      "name": "FCCoSp4",
+      "prob": 0.059,
+      "bv": 3.5
+     },
+     {
+      "name": "CSSp4",
+      "prob": 0.006,
+      "bv": 3.0
+     }
+    ],
+    "name": "CCoSp4",
+    "official_name": "CCoSp4",
+    "weighted": false,
+    "bv": 3.5,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.49,
+    "goe": 2.22,
+    "goe_points": 0.77,
+    "score": 4.27,
+    "official_score": 4.1
+   },
+   {
+    "type": "sequence",
+    "start": 67.85,
+    "end": 119.78,
+    "candidates": [
+     {
+      "name": "StSq3",
+      "prob": 0.899,
+      "bv": 3.3
+     },
+     {
+      "name": "StSq2",
+      "prob": 0.067,
+      "bv": 2.6
+     },
+     {
+      "name": "StSq1",
+      "prob": 0.035,
+      "bv": 1.8
+     }
+    ],
+    "name": "StSq3",
+    "official_name": "StSq3",
+    "weighted": false,
+    "bv": 3.3,
+    "residual": -0.02,
+    "factor": 1.0,
+    "effective_bv": 3.28,
+    "goe": 0.65,
+    "goe_points": 0.21,
+    "score": 3.5,
+    "official_score": 3.87
+   },
+   {
+    "type": "jump",
+    "start": 124.76,
+    "end": 127.74,
+    "candidates": [
+     {
+      "name": "3F",
+      "prob": 0.786,
+      "bv": 5.3
+     },
+     {
+      "name": "3F+2T",
+      "prob": 0.117,
+      "bv": 6.6
+     },
+     {
+      "name": "3F+1T",
+      "prob": 0.097,
+      "bv": 5.7
+     }
+    ],
+    "name": "3F",
+    "official_name": "3F",
+    "weighted": true,
+    "bv": 5.49,
+    "residual": -0.02,
+    "factor": 1.1,
+    "effective_bv": 6.02,
+    "goe": 0.24,
+    "goe_points": 0.13,
+    "score": 6.15,
+    "official_score": 4.62
+   },
+   {
+    "type": "spin",
+    "start": 131.16,
+    "end": 147.56,
+    "candidates": [
+     {
+      "name": "FCSp4",
+      "prob": 0.959,
+      "bv": 3.2
+     },
+     {
+      "name": "CSp4",
+      "prob": 0.032,
+      "bv": 2.6
+     },
+     {
+      "name": "CCSp4",
+      "prob": 0.009,
+      "bv": 3.2
+     }
+    ],
+    "name": "FCSp4",
+    "official_name": "FCSp4",
+    "weighted": false,
+    "bv": 3.2,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.19,
+    "goe": 3.08,
+    "goe_points": 0.98,
+    "score": 4.18,
+    "official_score": 3.75
+   },
+   {
+    "type": "spin",
+    "start": 152.25,
+    "end": 166.66,
+    "candidates": [
+     {
+      "name": "LSp4",
+      "prob": 0.976,
+      "bv": 2.7
+     },
+     {
+      "name": "LSp3",
+      "prob": 0.018,
+      "bv": 2.4
+     },
+     {
+      "name": "LSp2",
+      "prob": 0.006,
+      "bv": 1.9
+     }
+    ],
+    "name": "LSp4",
+    "official_name": "LSp4",
+    "weighted": false,
+    "bv": 2.7,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 2.69,
+    "goe": 1.92,
+    "goe_points": 0.52,
+    "score": 3.21,
+    "official_score": 3.16
+   }
+  ]
+ },
+ {
+  "video": "assets/videos/program_129.mp4",
+  "poster": "assets/images/program_129.webp",
+  "event": "World Championships 2021",
+  "category": "Women",
+  "duration": 169.0,
+  "tes": 30.48,
+  "official_tes": 30.24,
+  "elements": [
+   {
+    "type": "jump",
+    "start": 21.33,
+    "end": 24.54,
+    "candidates": [
+     {
+      "name": "3Lz",
+      "prob": 0.871,
+      "bv": 5.9
+     },
+     {
+      "name": "3Lo",
+      "prob": 0.085,
+      "bv": 4.9
+     },
+     {
+      "name": "3T",
+      "prob": 0.044,
+      "bv": 4.2
+     }
+    ],
+    "name": "3Lz",
+    "official_name": "3Lz",
+    "weighted": true,
+    "bv": 5.74,
+    "residual": -0.55,
+    "factor": 1.0,
+    "effective_bv": 5.19,
+    "goe": -0.87,
+    "goe_points": -0.45,
+    "score": 4.74,
+    "official_score": 5.65
+   },
+   {
+    "type": "jump",
+    "start": 47.71,
+    "end": 52.38,
+    "candidates": [
+     {
+      "name": "3Lz+2T",
+      "prob": 0.416,
+      "bv": 7.2
+     },
+     {
+      "name": "2Lz+3T",
+      "prob": 0.416,
+      "bv": 6.3
+     },
+     {
+      "name": "3Lz+1T",
+      "prob": 0.168,
+      "bv": 6.3
+     }
+    ],
+    "name": "3Lz+2T",
+    "official_name": "3Lo+2T",
+    "weighted": true,
+    "bv": 6.67,
+    "residual": -0.47,
+    "factor": 1.0,
+    "effective_bv": 6.2,
+    "goe": 0.23,
+    "goe_points": 0.12,
+    "score": 6.32,
+    "official_score": 6.62
+   },
+   {
+    "type": "spin",
+    "start": 54.26,
+    "end": 64.18,
+    "candidates": [
+     {
+      "name": "FSSp4",
+      "prob": 0.953,
+      "bv": 3.0
+     },
+     {
+      "name": "FCSSp4",
+      "prob": 0.031,
+      "bv": 3.0
+     },
+     {
+      "name": "SSp4",
+      "prob": 0.015,
+      "bv": 2.5
+     }
+    ],
+    "name": "FSSp4",
+    "official_name": "FSSp4",
+    "weighted": false,
+    "bv": 3.0,
+    "residual": 0.01,
+    "factor": 1.0,
+    "effective_bv": 3.0,
+    "goe": 1.55,
+    "goe_points": 0.47,
+    "score": 3.47,
+    "official_score": 3.56
+   },
+   {
+    "type": "jump",
+    "start": 84.01,
+    "end": 86.85,
+    "candidates": [
+     {
+      "name": "2A",
+      "prob": 0.917,
+      "bv": 3.3
+     },
+     {
+      "name": "1A",
+      "prob": 0.062,
+      "bv": 1.1
+     },
+     {
+      "name": "3A",
+      "prob": 0.021,
+      "bv": 8.0
+     }
+    ],
+    "name": "2A",
+    "official_name": "2A",
+    "weighted": true,
+    "bv": 3.26,
+    "residual": -0.04,
+    "factor": 1.1,
+    "effective_bv": 3.55,
+    "goe": 1.52,
+    "goe_points": 0.49,
+    "score": 4.04,
+    "official_score": 4.05
+   },
+   {
+    "type": "spin",
+    "start": 87.37,
+    "end": 106.91,
+    "candidates": [
+     {
+      "name": "CCoSp4",
+      "prob": 0.923,
+      "bv": 3.5
+     },
+     {
+      "name": "FCCoSp4",
+      "prob": 0.07,
+      "bv": 3.5
+     },
+     {
+      "name": "CCSp4",
+      "prob": 0.007,
+      "bv": 3.2
+     }
+    ],
+    "name": "CCoSp4",
+    "official_name": "CCoSp4",
+    "weighted": false,
+    "bv": 3.5,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.49,
+    "goe": 2.1,
+    "goe_points": 0.73,
+    "score": 4.22,
+    "official_score": 3.4
+   },
+   {
+    "type": "sequence",
+    "start": 106.24,
+    "end": 153.6,
+    "candidates": [
+     {
+      "name": "StSq3",
+      "prob": 0.567,
+      "bv": 3.3
+     },
+     {
+      "name": "StSq4",
+      "prob": 0.406,
+      "bv": 3.9
+     },
+     {
+      "name": "StSq1",
+      "prob": 0.028,
+      "bv": 1.8
+     }
+    ],
+    "name": "StSq3",
+    "official_name": "StSq3",
+    "weighted": false,
+    "bv": 3.3,
+    "residual": 0.0,
+    "factor": 1.0,
+    "effective_bv": 3.3,
+    "goe": 2.86,
+    "goe_points": 0.94,
+    "score": 4.25,
+    "official_score": 3.72
+   },
+   {
+    "type": "spin",
+    "start": 151.91,
+    "end": 164.14,
+    "candidates": [
+     {
+      "name": "LSp4",
+      "prob": 0.974,
+      "bv": 2.7
+     },
+     {
+      "name": "CCoSp4",
+      "prob": 0.016,
+      "bv": 3.5
+     },
+     {
+      "name": "LSp3",
+      "prob": 0.01,
+      "bv": 2.4
+     }
+    ],
+    "name": "LSp4",
+    "official_name": "LSp4",
+    "weighted": false,
+    "bv": 2.7,
+    "residual": -0.0,
+    "factor": 1.0,
+    "effective_bv": 2.7,
+    "goe": 2.77,
+    "goe_points": 0.75,
+    "score": 3.44,
+    "official_score": 3.24
+   }
+  ]
+ },
+ {
+  "video": "assets/videos/program_144.mp4",
+  "poster": "assets/images/program_144.webp",
+  "event": "World Championships 2022",
+  "category": "Men",
+  "duration": 162.08,
+  "tes": 40.11,
+  "official_tes": 38.85,
+  "elements": [
+   {
+    "type": "jump",
+    "start": 24.07,
+    "end": 27.01,
+    "candidates": [
+     {
+      "name": "3A",
+      "prob": 0.959,
+      "bv": 8.0
+     },
+     {
+      "name": "2A",
+      "prob": 0.023,
+      "bv": 3.3
+     },
+     {
+      "name": "1A",
+      "prob": 0.018,
+      "bv": 1.1
+     }
+    ],
+    "name": "3A",
+    "official_name": "3A",
+    "weighted": true,
+    "bv": 7.77,
+    "residual": 0.09,
+    "factor": 1.0,
+    "effective_bv": 7.86,
+    "goe": 1.08,
+    "goe_points": 0.85,
+    "score": 8.71,
+    "official_score": 6.51
+   },
+   {
+    "type": "jump",
+    "start": 38.85,
+    "end": 43.16,
+    "candidates": [
+     {
+      "name": "3Lo+3T",
+      "prob": 0.5,
+      "bv": 9.1
+     },
+     {
+      "name": "3Lz+3T",
+      "prob": 0.254,
+      "bv": 10.1
+     },
+     {
+      "name": "3Lo+2T",
+      "prob": 0.245,
+      "bv": 6.2
+     }
+    ],
+    "name": "3Lo+3T",
+    "official_name": "3Lo+3T",
+    "weighted": true,
+    "bv": 8.64,
+    "residual": 0.09,
+    "factor": 1.0,
+    "effective_bv": 8.73,
+    "goe": 1.59,
+    "goe_points": 0.82,
+    "score": 9.55,
+    "official_score": 9.94
+   },
+   {
+    "type": "jump",
+    "start": 54.72,
+    "end": 58.17,
+    "candidates": [
+     {
+      "name": "3Lz",
+      "prob": 0.902,
+      "bv": 5.9
+     },
+     {
+      "name": "3F",
+      "prob": 0.054,
+      "bv": 5.3
+     },
+     {
+      "name": "3A",
+      "prob": 0.044,
+      "bv": 8.0
+     }
+    ],
+    "name": "3Lz",
+    "official_name": "3Lz",
+    "weighted": true,
+    "bv": 5.96,
+    "residual": -0.16,
+    "factor": 1.1,
+    "effective_bv": 6.38,
+    "goe": -0.16,
+    "goe_points": -0.09,
+    "score": 6.29,
+    "official_score": 7.08
+   },
+   {
+    "type": "spin",
+    "start": 59.51,
+    "end": 74.2,
+    "candidates": [
+     {
+      "name": "FCSp4",
+      "prob": 0.976,
+      "bv": 3.2
+     },
+     {
+      "name": "FCSp3",
+      "prob": 0.013,
+      "bv": 2.8
+     },
+     {
+      "name": "CSp4",
+      "prob": 0.012,
+      "bv": 2.6
+     }
+    ],
+    "name": "FCSp4",
+    "official_name": "FCSp4",
+    "weighted": false,
+    "bv": 3.2,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.19,
+    "goe": 2.24,
+    "goe_points": 0.71,
+    "score": 3.9,
+    "official_score": 4.07
+   },
+   {
+    "type": "sequence",
+    "start": 74.95,
+    "end": 118.68,
+    "candidates": [
+     {
+      "name": "StSq3",
+      "prob": 0.851,
+      "bv": 3.3
+     },
+     {
+      "name": "StSq2",
+      "prob": 0.116,
+      "bv": 2.6
+     },
+     {
+      "name": "StSq4",
+      "prob": 0.034,
+      "bv": 3.9
+     }
+    ],
+    "name": "StSq3",
+    "official_name": "StSq3",
+    "weighted": false,
+    "bv": 3.3,
+    "residual": -0.0,
+    "factor": 1.0,
+    "effective_bv": 3.3,
+    "goe": 3.34,
+    "goe_points": 1.1,
+    "score": 4.4,
+    "official_score": 3.72
+   },
+   {
+    "type": "spin",
+    "start": 112.94,
+    "end": 125.97,
+    "candidates": [
+     {
+      "name": "CSSp4",
+      "prob": 0.965,
+      "bv": 3.0
+     },
+     {
+      "name": "SSp4",
+      "prob": 0.019,
+      "bv": 2.5
+     },
+     {
+      "name": "FCSSp4",
+      "prob": 0.016,
+      "bv": 3.0
+     }
+    ],
+    "name": "CSSp4",
+    "official_name": "CSSp4",
+    "weighted": false,
+    "bv": 3.0,
+    "residual": -0.02,
+    "factor": 1.0,
+    "effective_bv": 2.98,
+    "goe": 1.46,
+    "goe_points": 0.44,
+    "score": 3.42,
+    "official_score": 3.43
+   },
+   {
+    "type": "spin",
+    "start": 136.22,
+    "end": 158.73,
+    "candidates": [
+     {
+      "name": "FCCoSp4",
+      "prob": 0.928,
+      "bv": 3.5
+     },
+     {
+      "name": "CCoSp4",
+      "prob": 0.058,
+      "bv": 3.5
+     },
+     {
+      "name": "FCCoSp3",
+      "prob": 0.014,
+      "bv": 3.0
+     }
+    ],
+    "name": "FCCoSp4",
+    "official_name": "CCoSp4",
+    "weighted": false,
+    "bv": 3.5,
+    "residual": -0.04,
+    "factor": 1.0,
+    "effective_bv": 3.46,
+    "goe": 1.09,
+    "goe_points": 0.38,
+    "score": 3.84,
+    "official_score": 4.1
+   }
+  ]
+ },
+ {
+  "video": "assets/videos/program_533.mp4",
+  "poster": "assets/images/program_533.webp",
+  "event": "Skate America 2020",
+  "category": "Women",
+  "duration": 174.0,
+  "tes": 35.0,
+  "official_tes": 35.13,
+  "elements": [
+   {
+    "type": "jump",
+    "start": 33.5,
+    "end": 38.68,
+    "candidates": [
+     {
+      "name": "3Lz+3T",
+      "prob": 0.56,
+      "bv": 10.1
+     },
+     {
+      "name": "3Lz+2T",
+      "prob": 0.391,
+      "bv": 7.2
+     },
+     {
+      "name": "3Lz+1T",
+      "prob": 0.049,
+      "bv": 6.3
+     }
+    ],
+    "name": "3Lz+3T",
+    "official_name": "3Lz+3T",
+    "weighted": true,
+    "bv": 8.78,
+    "residual": -0.3,
+    "factor": 1.0,
+    "effective_bv": 8.48,
+    "goe": 0.0,
+    "goe_points": 0.0,
+    "score": 8.48,
+    "official_score": 7.25
+   },
+   {
+    "type": "jump",
+    "start": 54.99,
+    "end": 57.29,
+    "candidates": [
+     {
+      "name": "2A",
+      "prob": 0.863,
+      "bv": 3.3
+     },
+     {
+      "name": "1A",
+      "prob": 0.075,
+      "bv": 1.1
+     },
+     {
+      "name": "3A",
+      "prob": 0.062,
+      "bv": 8.0
+     }
+    ],
+    "name": "2A",
+    "official_name": "2A",
+    "weighted": true,
+    "bv": 3.43,
+    "residual": -0.03,
+    "factor": 1.0,
+    "effective_bv": 3.39,
+    "goe": 1.33,
+    "goe_points": 0.45,
+    "score": 3.85,
+    "official_score": 3.96
+   },
+   {
+    "type": "spin",
+    "start": 61.22,
+    "end": 76.82,
+    "candidates": [
+     {
+      "name": "CCoSp4",
+      "prob": 0.937,
+      "bv": 3.5
+     },
+     {
+      "name": "CCoSp3",
+      "prob": 0.059,
+      "bv": 3.0
+     },
+     {
+      "name": "FCCoSp4",
+      "prob": 0.005,
+      "bv": 3.5
+     }
+    ],
+    "name": "CCoSp4",
+    "official_name": "CCoSp4",
+    "weighted": false,
+    "bv": 3.5,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.49,
+    "goe": 1.98,
+    "goe_points": 0.69,
+    "score": 4.18,
+    "official_score": 4.48
+   },
+   {
+    "type": "spin",
+    "start": 81.23,
+    "end": 95.37,
+    "candidates": [
+     {
+      "name": "FCSp4",
+      "prob": 0.868,
+      "bv": 3.2
+     },
+     {
+      "name": "CSp4",
+      "prob": 0.092,
+      "bv": 2.6
+     },
+     {
+      "name": "FCSp3",
+      "prob": 0.04,
+      "bv": 2.8
+     }
+    ],
+    "name": "FCSp4",
+    "official_name": "FCSp4",
+    "weighted": false,
+    "bv": 3.2,
+    "residual": -0.01,
+    "factor": 1.0,
+    "effective_bv": 3.19,
+    "goe": 3.52,
+    "goe_points": 1.12,
+    "score": 4.32,
+    "official_score": 4.1
+   },
+   {
+    "type": "jump",
+    "start": 110.39,
+    "end": 112.91,
+    "candidates": [
+     {
+      "name": "3Lo",
+      "prob": 0.594,
+      "bv": 4.9
+     },
+     {
+      "name": "3F",
+      "prob": 0.231,
+      "bv": 5.3
+     },
+     {
+      "name": "3T",
+      "prob": 0.176,
+      "bv": 4.2
+     }
+    ],
+    "name": "3Lo",
+    "official_name": "3Lo",
+    "weighted": true,
+    "bv": 4.87,
+    "residual": -0.01,
+    "factor": 1.1,
+    "effective_bv": 5.34,
+    "goe": 2.42,
+    "goe_points": 1.17,
+    "score": 6.51,
+    "official_score": 6.96
+   },
+   {
+    "type": "sequence",
+    "start": 110.73,
+    "end": 158.01,
+    "candidates": [
+     {
+      "name": "StSq3",
+      "prob": 0.499,
+      "bv": 3.3
+     },
+     {
+      "name": "StSq4",
+      "prob": 0.404,
+      "bv": 3.9
+     },
+     {
+      "name": "StSq2",
+      "prob": 0.097,
+      "bv": 2.6
+     }
+    ],
+    "name": "StSq3",
+    "official_name": "StSq3",
+    "weighted": false,
+    "bv": 3.3,
+    "residual": 0.01,
+    "factor": 1.0,
+    "effective_bv": 3.31,
+    "goe": 2.96,
+    "goe_points": 0.98,
+    "score": 4.29,
+    "official_score": 4.55
+   },
+   {
+    "type": "spin",
+    "start": 158.65,
+    "end": 172.01,
+    "candidates": [
+     {
+      "name": "LSp4",
+      "prob": 0.933,
+      "bv": 2.7
+     },
+     {
+      "name": "LSp3",
+      "prob": 0.062,
+      "bv": 2.4
+     },
+     {
+      "name": "LSp2",
+      "prob": 0.005,
+      "bv": 1.9
+     }
+    ],
+    "name": "LSp4",
+    "official_name": "LSp4",
+    "weighted": false,
+    "bv": 2.7,
+    "residual": 0.0,
+    "factor": 1.0,
+    "effective_bv": 2.7,
+    "goe": 2.51,
+    "goe_points": 0.68,
+    "score": 3.38,
+    "official_score": 3.83
+   }
+  ]
+ }
+]

@@ -1,153 +1,344 @@
 "use strict";
 
-const player = document.getElementById("demo-player");
-const source = player.querySelector("source");
-const choices = [...document.querySelectorAll(".demo-choice")];
+const $ = (id) => document.getElementById(id);
+const FAST = 4;          // playback rate between elements
+const LEAD = 1.2;        // seconds of normal speed before an element starts
+const TYPE = { jump: "Jump", spin: "Spin", sequence: "Step sequence" };
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-choices.forEach((button) => {
-  button.addEventListener("click", () => {
-    if (button.getAttribute("aria-pressed") === "true") return;
-    const resume = !player.paused;
-    player.pause();
-    choices.forEach((choice) => choice.setAttribute("aria-pressed", String(choice === button)));
-    source.src = button.dataset.video;
-    player.poster = button.dataset.poster;
-    player.setAttribute("aria-label", button.dataset.label + " score-sheet walkthrough");
-    document.getElementById("demo-current").textContent = button.dataset.label;
-    player.querySelector("a").href = button.dataset.video;
-    player.load();
-    if (resume) player.play().catch(() => {});
-  });
-});
+const fmt = (x) => x.toFixed(2);
+const signed = (x) => (x < 0 ? "−" : "+") + Math.abs(x).toFixed(2);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+/* ── Page chrome ── */
+window.addEventListener("scroll", () => $("bar").classList.toggle("scrolled", scrollY > 8), { passive: true });
+requestAnimationFrame(() => document.querySelector(".hero").classList.add("play"));
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
-function selectTab(tab, focus = false) {
-  tabs.forEach((candidate) => {
-    const active = candidate === tab;
-    candidate.setAttribute("aria-selected", String(active));
-    candidate.tabIndex = active ? 0 : -1;
-    document.getElementById(candidate.getAttribute("aria-controls")).hidden = !active;
-  });
-  if (focus) tab.focus();
-}
-tabs.forEach((tab, index) => {
-  tab.addEventListener("click", () => selectTab(tab));
-  tab.addEventListener("keydown", (event) => {
-    let target;
-    if (event.key === "ArrowRight") target = tabs[(index + 1) % tabs.length];
-    if (event.key === "ArrowLeft") target = tabs[(index + tabs.length - 1) % tabs.length];
-    if (event.key === "Home") target = tabs[0];
-    if (event.key === "End") target = tabs[tabs.length - 1];
-    if (target) {
-      event.preventDefault();
-      selectTab(target, true);
-    }
-  });
-});
-
-const dialog = document.getElementById("figure-dialog");
-document.querySelectorAll("[data-figure]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const expanded = document.getElementById("enlarged-figure");
-    expanded.src = button.dataset.figure;
-    expanded.alt = button.querySelector("img").alt;
-    dialog.showModal();
-  });
-});
-document.getElementById("close-figure").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", (event) => {
-  if (event.target === dialog) {
-    const bounds = dialog.getBoundingClientRect();
-    if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) dialog.close();
+function selectTab(tab) {
+  for (const t of tabs) {
+    const on = t === tab;
+    t.setAttribute("aria-selected", on);
+    t.tabIndex = on ? 0 : -1;
+    $(t.getAttribute("aria-controls")).hidden = !on;
   }
+}
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => selectTab(t));
+  t.addEventListener("keydown", (e) => {
+    const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (!d) return;
+    const next = tabs[(i + d + tabs.length) % tabs.length];
+    selectTab(next);
+    next.focus();
+  });
 });
 
-function resourceLink(id, url, label) {
-  if (!url) return;
-  const link = document.createElement("a");
-  link.id = id;
-  link.className = "pill";
-  link.href = url;
-  link.target = "_blank";
-  link.rel = "noopener";
-  link.textContent = label;
-  document.getElementById(id).replaceWith(link);
+const zoom = $("zoom");
+document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("click", () => {
+  $("zoomImg").src = b.dataset.zoom;
+  $("zoomImg").alt = b.querySelector("img").alt;
+  zoom.showModal();
+}));
+$("zoomClose").addEventListener("click", () => zoom.close());
+zoom.addEventListener("click", (e) => { if (e.target === zoom) zoom.close(); });
+
+/* ── Live demo ── */
+const video = $("video");
+const track = $("track");
+const head = $("head");
+const sheet = $("sheet");
+let programs = [];
+let P = null;               // current program
+let committed = [];         // element committed to the sheet
+let shown = -1;             // element whose Spell/Score cards are on display
+let mode = "idle";          // idle | play | hold | paused
+let userPaused = false;
+let inView = false;
+let lastT = 0;
+let timers = [];
+let segs = [];
+let slots = [];
+
+function clearTimers() { timers.forEach(clearTimeout); timers = []; }
+function later(ms, fn) { timers.push(setTimeout(fn, reduceMotion ? Math.min(ms, 200) : ms)); }
+function setIcon(btn, name, label) {
+  btn.querySelector("use").setAttribute("href", "#i-" + name);
+  btn.setAttribute("aria-label", label);
 }
 
-fetch("site.json")
-  .then((response) => {
-    if (!response.ok) throw new Error("Site metadata unavailable.");
-    return response.json();
-  })
-  .then((site) => {
-    const authors = document.getElementById("paper-authors");
-    for (const author of site.authors) {
-      const item = document.createElement("span");
-      const name = document.createElement(author.url ? "a" : "span");
-      name.textContent = author.name;
-      if (author.url) {
-        name.href = author.url;
-        name.target = "_blank";
-        name.rel = "noopener";
-      }
-      item.appendChild(name);
-      const markers = (site.affiliations.length > 1 ? (author.affiliations || []).join(",") : "") + (author.equal_contribution ? "*" : "");
-      if (markers) {
-        const marker = document.createElement("sup");
-        marker.textContent = markers;
-        item.appendChild(marker);
-      }
-      authors.appendChild(item);
-    }
-    authors.hidden = site.authors.length === 0;
-    const affiliations = document.getElementById("paper-affiliations");
-    for (const affiliation of site.affiliations) {
-      const line = document.createElement("p");
-      if (site.affiliations.length > 1) {
-        const marker = document.createElement("sup");
-        marker.textContent = affiliation.id + " ";
-        line.appendChild(marker);
-      }
-      line.appendChild(document.createTextNode(affiliation.name));
-      affiliations.appendChild(line);
-    }
-    if (site.authors.some((author) => author.equal_contribution)) {
-      const line = document.createElement("p");
-      line.textContent = "* Equal contribution";
-      affiliations.appendChild(line);
-    }
-    if (site.emails && site.emails.length) {
-      const line = document.createElement("p");
-      line.className = "paper-emails";
-      for (const address of site.emails) {
-        const link = document.createElement("a");
-        link.href = "mailto:" + address;
-        link.textContent = address;
-        line.appendChild(link);
-      }
-      affiliations.appendChild(line);
-    }
-    affiliations.hidden = affiliations.children.length === 0;
-    if (site.venue) {
-      const venue = document.getElementById("paper-venue");
-      venue.textContent = site.venue;
-      venue.hidden = false;
-    }
-    resourceLink("paper-pdf", site.pdf_url, "Paper PDF");
-    resourceLink("paper-arxiv", site.arxiv_url, "arXiv");
-  })
-  .catch((error) => console.error(error.message));
+function waitHTML(text) { return `<p class="wait"><b aria-hidden="true"><i></i><i></i><i></i></b>${text}</p>`; }
 
-if ("IntersectionObserver" in window) {
-  const navigation = [...document.querySelectorAll(".nav-links a")];
-  const observer = new IntersectionObserver((entries) => {
-    const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-    if (!visible.length) return;
-    navigation.forEach((link) => {
-      if (link.getAttribute("href") === "#" + visible[0].target.id) link.setAttribute("aria-current", "location");
-      else link.removeAttribute("aria-current");
-    });
-  }, { rootMargin: "-15% 0px -45% 0px", threshold: [0, 0.2, 0.5] });
-  document.querySelectorAll("main > section[id]").forEach((section) => observer.observe(section));
+function renderSpot(k, p) {
+  const n = P.elements.length;
+  const body = $("spotBody");
+  const count = k < 0 ? `${committed.filter(Boolean).length} of ${n} found` : `Element ${k + 1} of ${n}`;
+  if ($("spotCount").textContent !== count) $("spotCount").textContent = count;
+  if (body.dataset.k !== String(k)) {
+    body.dataset.k = k;
+    if (k < 0) {
+      body.innerHTML = waitHTML("Watching for the next element");
+    } else {
+      body.innerHTML = `<div class="kind pop"><strong>${TYPE[P.elements[k].type]}</strong><span class="bar-fill"><span></span></span></div>`;
+    }
+    $("cardSpot").classList.toggle("live", k >= 0);
+  }
+  if (k >= 0) body.querySelector(".bar-fill span").style.setProperty("--p", Math.max(0, Math.min(1, p)));
+}
+function resetSpotBody() { delete $("spotBody").dataset.k; }
+
+function renderSpell(k, animate) {
+  const card = $("cardSpell");
+  if (k < 0) {
+    $("spellBody").innerHTML = waitHTML("Waiting for a spotted interval");
+    card.classList.remove("live");
+    return;
+  }
+  const e = P.elements[k];
+  const rows = e.candidates.map((c, i) => `
+    <div class="cand${i === 0 ? " top" : ""}" style="--k:${i}">
+      <span class="nm">${esc(c.name)}</span>
+      <span class="pb"><span style="--p:${c.prob}"></span></span>
+      <span class="pc num">${Math.round(c.prob * 100)}%</span>
+    </div>`).join("");
+  const bv = e.weighted
+    ? `Base value <b class="num">${fmt(e.bv)}</b>, weighted over the top three names.`
+    : `Base value <b class="num">${fmt(e.bv)}</b> from the ISU table.`;
+  const judges = e.official_name !== e.name ? `<br>Judges' call: <span class="judges">${esc(e.official_name)}</span>` : "";
+  $("spellBody").innerHTML = `<div class="cands${animate ? " go" : ""}">${rows}</div><p class="note">${bv}${judges}</p>`;
+  card.classList.add("live");
 }
 
+function renderScore(k, animate) {
+  const card = $("cardScore");
+  if (k < 0) {
+    $("scoreBody").innerHTML = waitHTML("Waiting for an exact name");
+    card.classList.remove("live");
+    return;
+  }
+  const e = P.elements[k];
+  let i = 0;
+  const term = (v, label, hit) => `<span class="term${hit ? " hit" : ""}" style="--k:${i++}"><b class="num">${v}</b><small>${label}</small></span>`;
+  const op = (s) => `<span class="op" style="--k:${i++}">${s}</span>`;
+  let eq = term(fmt(e.bv), "base value") + op("+") + term(signed(e.residual), "BV residual");
+  if (e.factor !== 1) eq += op("×") + term(e.factor.toFixed(1), "second half");
+  eq += op("+") + term(signed(e.goe_points), `GOE, grade ${signed(e.goe)}`, true);
+  $("scoreBody").innerHTML = `<div class="eq${animate ? " go" : ""}">${eq}</div>
+    <div class="result${animate ? " go" : ""}"><span class="big num">${fmt(e.score)}</span><span class="vs">Judges <span class="num">${fmt(e.official_score)}</span></span></div>`;
+  card.classList.add("live");
+}
+
+function buildProgram() {
+  track.querySelectorAll(".seg").forEach((s) => s.remove());
+  segs = P.elements.map((e, k) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "seg";
+    b.style.left = (100 * e.start / P.duration) + "%";
+    b.style.width = (100 * (e.end - e.start) / P.duration) + "%";
+    b.setAttribute("aria-label", `Jump to element ${k + 1}, ${TYPE[e.type].toLowerCase()}`);
+    b.innerHTML = '<span class="fill"></span>';
+    b.addEventListener("click", (ev) => { ev.stopPropagation(); seek(Math.max(0, e.start - 0.8), true); });
+    track.appendChild(b);
+    return b;
+  });
+  sheet.innerHTML = "";
+  slots = P.elements.map(() => {
+    const d = document.createElement("div");
+    d.className = "slot";
+    sheet.appendChild(d);
+    return d;
+  });
+  const total = document.createElement("div");
+  total.className = "total";
+  total.id = "total";
+  total.innerHTML = '<span class="lbl">Our TES</span><span class="big num" id="tes">0.00</span><span class="of">Judges <span class="num" id="tesJ">0.00</span></span>';
+  sheet.appendChild(total);
+}
+
+function fillSlot(k, animate) {
+  const e = P.elements[k];
+  const s = slots[k];
+  s.className = "slot filled" + (animate ? " drop" : "");
+  s.innerHTML = `<span class="nm">${esc(e.name)}</span><span class="sc num">${fmt(e.score)}</span><span class="of">Judges <span class="num">${fmt(e.official_score)}</span></span>`;
+  segs[k].classList.add("done");
+  if (animate && sheet.scrollWidth > sheet.clientWidth) sheet.scrollTo({ left: s.offsetLeft - 8, behavior: "smooth" });
+}
+
+function updateTotal(animate) {
+  let ours = 0, judges = 0;
+  committed.forEach((c, k) => { if (c) { ours += P.elements[k].score; judges += P.elements[k].official_score; } });
+  $("tes").textContent = fmt(ours);
+  $("tesJ").textContent = fmt(judges);
+  const t = $("total");
+  if (animate) { t.classList.remove("bump"); void t.offsetWidth; t.classList.add("bump"); }
+}
+
+function activeAt(t) { return P.elements.findIndex((e) => t >= e.start && t < e.end); }
+
+/* Bring every card, the sheet and the timeline in line with time t, without animation. */
+function syncTo(t) {
+  clearTimers();
+  $("hold").classList.remove("on");
+  committed = P.elements.map((e) => e.end <= t);
+  slots.forEach((s, k) => {
+    if (committed[k]) fillSlot(k, false);
+    else { s.className = "slot"; s.innerHTML = ""; segs[k].classList.remove("done"); }
+  });
+  updateTotal(false);
+  const k = activeAt(t);
+  resetSpotBody();
+  const last = committed.lastIndexOf(true);
+  shown = k >= 0 ? -1 : last;
+  renderSpot(k, k >= 0 ? (t - P.elements[k].start) / (P.elements[k].end - P.elements[k].start) : 0);
+  renderSpell(shown, false);
+  renderScore(shown, false);
+  lastT = t;
+}
+
+function seek(t, play) {
+  video.currentTime = t;
+  syncTo(t);
+  if (play) { userPaused = false; start(); }
+}
+
+function start() {
+  if (mode === "hold") return;
+  const p = video.play();
+  mode = "play";
+  $("bigPlay").hidden = true;
+  setIcon($("toggle"), "pause", "Pause");
+  if (p) p.catch(() => { mode = "idle"; $("bigPlay").hidden = false; setIcon($("toggle"), "play", "Play"); });
+}
+
+function stop(byUser) {
+  if (byUser) userPaused = true;
+  if (mode === "hold") finishBeat();
+  video.pause();
+  mode = byUser ? "paused" : "idle";
+  setIcon($("toggle"), "play", "Play");
+  $("speed").classList.remove("on");
+}
+
+/* The decision beat: the video holds while Spell, then Score, then the sheet update. */
+let beatK = -1;
+function beat(k) {
+  mode = "hold";
+  beatK = k;
+  video.pause();
+  $("speed").classList.remove("on");
+  $("hold").classList.add("on");
+  renderSpot(k, 1);
+  shown = k;
+  renderSpell(k, true);
+  $("scoreBody").innerHTML = waitHTML("Looking up the base value");
+  later(1400, () => renderScore(k, true));
+  later(3000, () => { committed[k] = true; fillSlot(k, true); updateTotal(true); });
+  later(3700, () => {
+    $("hold").classList.remove("on");
+    beatK = -1;
+    mode = "play";
+    if (k === P.elements.length - 1) later(2600, () => nextProgram());
+    else if (!userPaused && inView) start();
+    else mode = "idle";
+  });
+}
+function finishBeat() {
+  clearTimers();
+  if (beatK >= 0 && !committed[beatK]) { committed[beatK] = true; fillSlot(beatK, false); updateTotal(false); renderScore(beatK, false); }
+  $("hold").classList.remove("on");
+  beatK = -1;
+  mode = "paused";
+}
+
+function tick() {
+  requestAnimationFrame(tick);
+  if (!P || mode === "hold") return;
+  const t = video.currentTime;
+  const d = video.duration || P.duration;
+  head.style.left = (100 * t / d) + "%";
+  if (video.paused || video.seeking) return;
+
+  const k = activeAt(t);
+  // Crossed the end of an element during playback: judge it.
+  const crossed = P.elements.findIndex((e, j) => !committed[j] && e.end <= t && e.end > lastT - 0.6);
+  lastT = t;
+  if (crossed >= 0) { segs[crossed].style.setProperty("--p", 1); beat(crossed); return; }
+
+  segs.forEach((s, j) => s.classList.toggle("now", j === k));
+  if (k >= 0) {
+    const e = P.elements[k];
+    const p = (t - e.start) / (e.end - e.start);
+    segs[k].querySelector(".fill").style.setProperty("--p", p);
+    if (shown !== -1) { shown = -1; renderSpell(-1); renderScore(-1); }
+    renderSpot(k, p);
+  } else {
+    renderSpot(-1);
+  }
+  const next = P.elements.find((e) => e.start > t);
+  const rate = k >= 0 || (next && next.start - t < LEAD) ? 1 : FAST;
+  if (video.playbackRate !== rate) video.playbackRate = rate;
+  $("speed").classList.toggle("on", rate > 1);
+}
+
+function load(i) {
+  clearTimers();
+  beatK = -1;
+  P = programs[i];
+  document.querySelectorAll(".prog").forEach((b, j) => b.setAttribute("aria-pressed", j === i));
+  video.pause();
+  video.poster = P.poster;
+  video.src = P.video;
+  video.playbackRate = FAST;
+  buildProgram();
+  syncTo(0);
+  mode = "idle";
+  if (!userPaused && inView) start();
+  else { setIcon($("toggle"), "play", "Play"); }
+}
+function nextProgram() {
+  const i = programs.indexOf(P);
+  load((i + 1) % programs.length);
+}
+
+function buildPicker() {
+  const box = $("programs");
+  programs.forEach((p, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "prog";
+    b.setAttribute("aria-pressed", "false");
+    b.innerHTML = `<img src="${p.poster}" alt="" width="112" height="63" loading="lazy"><span><span class="ev">${esc(p.event)}</span><br><span class="ct">${p.category}, short program</span></span>`;
+    b.addEventListener("click", () => { userPaused = false; load(i); });
+    box.appendChild(b);
+  });
+}
+
+track.addEventListener("click", (ev) => {
+  const r = track.getBoundingClientRect();
+  const d = video.duration || P.duration;
+  seek(Math.max(0, Math.min(d - 0.1, (ev.clientX - r.left) / r.width * d)), true);
+});
+$("toggle").addEventListener("click", () => (mode === "play" || mode === "hold" ? stop(true) : (userPaused = false, start())));
+$("bigPlay").addEventListener("click", () => { userPaused = false; start(); });
+video.addEventListener("click", () => (mode === "play" || mode === "hold" ? stop(true) : (userPaused = false, start())));
+video.addEventListener("ended", () => { if (mode !== "hold") later(1500, () => nextProgram()); });
+
+new IntersectionObserver((entries) => {
+  inView = entries[0].isIntersecting;
+  if (!P) return;
+  if (inView && !userPaused && mode === "idle") start();
+  else if (!inView && mode === "play") stop(false);
+}, { threshold: 0.35 }).observe($("demo"));
+
+fetch("assets/demo/programs.json")
+  .then((r) => r.json())
+  .then((data) => {
+    programs = data;
+    buildPicker();
+    load(0);
+    requestAnimationFrame(tick);
+  })
+  .catch(() => {
+    $("spotBody").innerHTML = '<p class="wait">The demonstration data could not be loaded. Serve this folder over HTTP to view it.</p>';
+  });

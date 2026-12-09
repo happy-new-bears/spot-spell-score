@@ -4,39 +4,29 @@ GitHub Pages serves this directory at:
 
 https://happy-new-bears.github.io/spot-spell-score/
 
-## Publish
+Pages settings: **Deploy from a branch**, branch **main**, folder **/docs**.
 
-Open the repository's **Settings → Pages**. Under **Build and deployment**, select:
+## Files
 
-- Source: **Deploy from a branch**
-- Branch: **main**
-- Folder: **/docs**
+- `index.html`: page content, authors, links and the three result tables.
+- `styles.css`: design tokens (colours, type scale, spacing) at the top, then components.
+- `app.js`: the live demonstration, result tabs and figure zoom.
+- `assets/demo/programs.json`: per-element predictions that drive the live demonstration.
+- `assets/videos/program_*.mp4`: muted program videos (H.264, 854 px wide, one keyframe per second).
+- `assets/images/`: video posters and paper figures.
+- `assets/fonts/`: Fredoka and Nunito (SIL Open Font License), latin subset.
+- `tables.json`: the result tables as data, with the source file's SHA-256.
 
-Save the settings. Subsequent commits to this directory update the page.
+## Live demonstration
 
-## Edit paper metadata
+The page plays each program and follows its predicted elements: normal speed inside a
+predicted interval, four times faster between intervals, and a short hold after each
+interval while Spell, Score and the score sheet update.
 
-Update `site.json` with the author list, affiliations, venue, and paper links. Author records use `name`, `affiliations` (a list of affiliation IDs), and optional `url` and `equal_contribution` fields. Affiliation records use `id` and `name`.
-
-Set `pdf_url` and `arxiv_url` to their final URLs to activate the corresponding buttons.
-
-## Update assets and results
-
-- `assets/videos/`: the four demonstration videos.
-- `assets/images/`: video posters and figures rendered from the paper.
-- `demos.json`: video durations and labels.
-- `tables.json`: the three main-paper tables and the source file's SHA-256.
-- `index.html`: the displayed content and tables.
-- `styles.css` and `app.js`: responsive layout and page interactions.
-
-Update each result in both `tables.json` and the corresponding HTML table.
+`programs.json` comes from the corrected score sheets (seed 65537 Score model, released
+Spot–Spell predictions). Every element score and program TES equals the model output.
 
 ## Preview
 
-From the repository root:
-
-```bash
-python3 -m http.server 8000 --directory docs
-```
-
-Open `http://localhost:8000`.
+Video seeking needs HTTP range requests. GitHub Pages supports them; Python's
+`http.server` does not, so seek and the element buttons behave poorly with it.

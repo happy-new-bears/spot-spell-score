@@ -59,14 +59,14 @@
         <div class="player">
           <div class="left">
             <div class="screen">
-              <video id="video" muted playsinline preload="metadata"></video>
-              <span class="speed" id="speed"><svg aria-hidden="true"><use href="#i-ff"/></svg>4×</span>
+              <video id="video" muted playsinline preload="auto"></video>
+              <span class="speed" id="speed"><svg aria-hidden="true"><use href="#i-ff"/></svg>2×</span>
               <span class="hold" id="hold">Judging this element</span>
               <button class="big-play" id="bigPlay" type="button" aria-label="Play the demonstration"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
             </div>
             <div class="transport">
               <button class="tbtn" id="toggle" type="button" aria-label="Play"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
-              <div class="track" id="track" role="group" aria-label="Spotted elements; select one to jump to it"><span class="head" id="head"></span></div>
+              <div class="track" id="track" role="group" aria-label="Timeline of spotted elements; drag to scrub or select an element to jump to it"><span class="head" id="head"><span class="skater" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="19" cy="5" r="3.2" fill="currentColor"/><path d="M18 9.5 15 18M7.5 11.5 17 11l9-3.5M15 18l1.2 6-1.2 4.5M15 18l10.5 3.5M9.5 29.5h11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></div>
             </div>
           </div>
 
@@ -96,12 +96,12 @@
         <h2 id="method-title">Judged element by element</h2>
         <p class="lead">Official judging assembles the technical element score one element at a time: the exact name of an element fixes its base value in the rulebook, and only the execution is left to judgment. Instead of regressing a whole program to one number, we keep that structure.</p>
         <div class="steps">
-          <article class="step spot"><h3><i></i>Spot</h3><p>Find where each element starts and ends, and whether it is a jump, a spin or a step sequence.</p><p class="out">Intervals and coarse types</p></article>
-          <article class="step spell"><h3><i></i>Spell</h3><p>Look again at each interval at sub-second density and retrieve its exact name among 205 rule-defined categories.</p><p class="out">Ranked exact names</p></article>
-          <article class="step score"><h3><i></i>Score</h3><p>Look the base value up in the ISU table, correct it with a BV residual, and grade execution against reference examples with known grades.</p><p class="out">Element scores and TES</p></article>
+          <article class="step spot" data-stage="spot" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Spot</h3><p>Find where each element starts and ends, and whether it is a jump, a spin or a step sequence.</p><p class="out">Intervals and coarse types</p></article>
+          <article class="step spell" data-stage="spell" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Spell</h3><p>Look again at each interval at sub-second density and retrieve its exact name among 205 rule-defined categories.</p><p class="out">Ranked exact names</p></article>
+          <article class="step score" data-stage="score" role="button" tabindex="0" aria-pressed="false" aria-controls="framework"><h3><i></i>Score</h3><p>Look the base value up in the ISU table, correct it with a BV residual, and grade execution against reference examples with known grades.</p><p class="out">Element scores and TES</p></article>
         </div>
-        <figure class="fig">
-          <button type="button" data-zoom="assets/images/framework.webp" aria-label="Enlarge the framework figure"><img src="assets/images/framework.webp" width="2389" height="1114" loading="lazy" alt="Framework: frozen video-language features feed Spot; Spell uses Temporal Foveation and the Atom Patch; Score combines base-value lookup with reference-based execution grading. A separate audio-visual branch predicts PCS."></button>
+        <figure class="fig framework" id="frameworkFig">
+          <button type="button" data-zoom="assets/images/framework.webp" aria-label="Enlarge the framework figure"><span class="fig-canvas" id="framework"><img src="assets/images/framework.webp" width="2389" height="1114" loading="lazy" alt="Framework: frozen video-language features feed Spot; Spell uses Temporal Foveation and the Atom Patch; Score combines base-value lookup with reference-based execution grading. A separate audio-visual branch predicts PCS."><span class="region" data-stage="spot" style="left:31.27%;top:0.00%;width:17.33%;height:66.07%"></span><span class="region" data-stage="spell" style="left:49.64%;top:0.00%;width:19.34%;height:66.07%"></span><span class="region" data-stage="score" style="left:68.82%;top:0.00%;width:31.18%;height:66.07%"></span></span></button>
           <figcaption>The technical branch follows Spot, Spell and Score. A separate audio-visual branch with an explicit rhythm representation predicts the program component score.</figcaption>
         </figure>
 

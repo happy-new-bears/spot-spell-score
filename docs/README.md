@@ -12,7 +12,7 @@ Pages settings: **Deploy from a branch**, branch **main**, folder **/docs**.
 - `styles.css`: design tokens (colours, type scale, spacing) at the top, then components.
 - `app.js`: the live demonstration, result tabs and figure zoom.
 - `assets/demo/programs.json`: per-element predictions that drive the live demonstration.
-- `assets/videos/program_*.mp4`: muted program videos (H.264, 854 px wide, one keyframe per second).
+- `assets/videos/program_*.mp4`: muted program videos (H.264, up to 1280 px wide, one keyframe per second).
 - `assets/images/`: video posters and paper figures.
 - `assets/fonts/`: Fredoka and Nunito (SIL Open Font License), latin subset.
 - `tables.json`: the result tables as data, with the source file's SHA-256.
@@ -20,7 +20,7 @@ Pages settings: **Deploy from a branch**, branch **main**, folder **/docs**.
 ## Live demonstration
 
 The page plays each program and follows its predicted elements: normal speed inside a
-predicted interval, four times faster between intervals, and a short hold after each
+predicted interval, twice as fast between intervals, and a short hold after each
 interval while Spell, Score and the score sheet update.
 
 `programs.json` comes from the corrected score sheets (seed 65537 Score model, released

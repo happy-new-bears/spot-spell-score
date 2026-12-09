@@ -135,7 +135,7 @@ p { margin: 0; }
 .big-play:hover { transform: scale(1.06); }
 .big-play[hidden] { display: none; }
 
-.transport { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
+.transport { display: flex; align-items: center; gap: 12px; margin-top: 46px; }
 .tbtn {
   flex: none; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--ink); color: #fff;
   display: grid; place-items: center; cursor: pointer; box-shadow: 0 3px 0 var(--ink-edge);
@@ -152,6 +152,23 @@ p { margin: 0; }
 .seg:hover { box-shadow: 0 0 0 2px var(--ink) inset; }
 .seg.now { box-shadow: 0 0 0 2px var(--spot-deep) inset; }
 .head { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--ink); pointer-events: none; }
+/* The playhead is a skater who performs whatever Spot is seeing. */
+.skater { position: absolute; bottom: calc(100% + 1px); left: 50%; width: 34px; height: 34px; margin-left: -17px; color: var(--ink); perspective: 120px; }
+.skater svg { width: 100%; height: 100%; transform-origin: 50% 92%; animation: glide 1.6s ease-in-out infinite alternate; }
+.head.fast .skater svg { animation: glide-fast .5s ease-in-out infinite alternate; }
+.head.jump .skater svg { animation: hop 1s var(--ease-out) infinite; }
+.head.spin .skater svg { animation: twirl .55s linear infinite; }
+.head.sequence .skater svg { animation: steps .45s ease-in-out infinite alternate; }
+.head.jump .skater, .head.spin .skater, .head.sequence .skater { color: var(--spot-deep); }
+.head.hold .skater svg { animation: none; }
+@keyframes glide { from { transform: translateY(0) rotate(0); } to { transform: translateY(-1.5px) rotate(-3deg); } }
+@keyframes glide-fast { from { transform: rotate(12deg) translateX(-1px); } to { transform: rotate(16deg) translateX(1px); } }
+@keyframes hop { 0%, 100% { transform: translateY(0) rotateY(0); } 45% { transform: translateY(-13px) rotateY(540deg); } 70% { transform: translateY(0) rotateY(1080deg); } }
+@keyframes twirl { to { transform: rotateY(360deg); } }
+@keyframes steps { from { transform: translateX(-3px) rotate(-9deg); } to { transform: translateX(3px) rotate(9deg); } }
+.track { touch-action: none; }
+.track.dragging { cursor: grabbing; }
+.track.dragging .seg { cursor: grabbing; }
 
 .panels { display: grid; gap: 12px; align-content: start; }
 .card {
@@ -249,9 +266,15 @@ p { margin: 0; }
 .section.alt { background: var(--surface); }
 .lead { margin-top: 16px; max-width: 64ch; color: var(--ink-2); }
 .steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
-.step { padding: 22px 22px 24px; border-radius: var(--r-md); background: var(--ice); position: relative; overflow: hidden; }
-.step::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: var(--c); }
-.step.spot { --c: var(--spot); } .step.spell { --c: var(--spell); } .step.score { --c: var(--score); }
+.step {
+  padding: 22px 22px 24px; border-radius: var(--r-md); background: var(--ice); cursor: pointer;
+  transition: box-shadow .2s var(--ease-out), transform .2s var(--ease-spring), background-color .2s;
+}
+.step.spot { --c: var(--spot); --c-edge: var(--spot-edge); --c-tint: var(--spot-tint); }
+.step.spell { --c: var(--spell); --c-edge: var(--spell-edge); --c-tint: var(--spell-tint); }
+.step.score { --c: var(--score); --c-edge: var(--score-edge); --c-tint: var(--score-tint); }
+.step:hover { box-shadow: 0 0 0 2px var(--edge) inset; }
+.step[aria-pressed="true"] { background: var(--surface); box-shadow: 0 0 0 3px var(--c) inset, 0 5px 0 var(--c-edge); transform: translateY(-3px); }
 .step h3 { display: flex; align-items: center; gap: 10px; }
 .step h3 i { width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
 .step p { margin-top: 10px; color: var(--ink-2); }
@@ -260,6 +283,20 @@ p { margin: 0; }
 .fig button { display: block; width: 100%; padding: 16px; border: 0; border-radius: var(--r-md); background: var(--surface); box-shadow: 0 0 0 2px var(--line) inset; cursor: zoom-in; }
 .section.alt .fig button { background: var(--ice); box-shadow: none; }
 .fig img { width: 100%; height: auto; }
+
+/* Framework figure: a ring around the whole figure by default; selecting a step moves the ring to that stage. */
+.fig-canvas { position: relative; display: block; overflow: hidden; border-radius: 10px; }
+.section .fig.framework button { transition: box-shadow .3s var(--ease-out); box-shadow: 0 0 0 3px var(--ink-2) inset; }
+.section .fig.framework.focus button { box-shadow: 0 0 0 2px var(--line) inset; }
+.region {
+  position: absolute; border-radius: 16px; pointer-events: none; opacity: 0;
+  box-shadow: inset 0 0 0 3.5px var(--c), 0 0 0 200vmax rgb(243 247 251 / .62);
+  transform: scale(1.03); transition: opacity .3s var(--ease-out), transform .35s var(--ease-spring);
+}
+.region[data-stage="spot"] { --c: var(--spot-edge); }
+.region[data-stage="spell"] { --c: var(--spell-edge); }
+.region[data-stage="score"] { --c: var(--score-edge); }
+.region.on { opacity: 1; transform: none; }
 .fig.narrow button { max-width: 760px; margin-inline: auto; }
 .fig figcaption { margin-top: 12px; font-size: var(--t-small); color: var(--muted); max-width: 80ch; }
 .sub { margin-top: 64px; }

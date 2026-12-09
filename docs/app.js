@@ -1,7 +1,8 @@
 "use strict";
 
 const $ = (id) => document.getElementById(id);
-const FAST = 4;          // playback rate between elements
+const FAST = 2;          // playback rate between elements
+const INTRO = 4;         // seconds of skating shown before the first element
 const LEAD = 1.2;        // seconds of normal speed before an element starts
 const TYPE = { jump: "Jump", spin: "Spin", sequence: "Step sequence" };
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -42,6 +43,23 @@ document.querySelectorAll("[data-zoom]").forEach((b) => b.addEventListener("clic
 }));
 $("zoomClose").addEventListener("click", () => zoom.close());
 zoom.addEventListener("click", (e) => { if (e.target === zoom) zoom.close(); });
+
+/* ── Method: selecting a step highlights its stage in the framework figure ── */
+const steps = [...document.querySelectorAll(".step[data-stage]")];
+const figure = $("frameworkFig");
+let stepTimer = 0;
+function focusStage(stage) {
+  clearTimeout(stepTimer);
+  for (const s of steps) s.setAttribute("aria-pressed", s.dataset.stage === stage);
+  figure.querySelectorAll(".region").forEach((r) => r.classList.toggle("on", r.dataset.stage === stage));
+  figure.classList.toggle("focus", Boolean(stage));
+  if (stage) stepTimer = setTimeout(() => focusStage(null), 6000);
+}
+for (const s of steps) {
+  const pick = () => focusStage(s.getAttribute("aria-pressed") === "true" ? null : s.dataset.stage);
+  s.addEventListener("click", pick);
+  s.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } });
+}
 
 /* ── Live demo ── */
 const video = $("video");
@@ -138,7 +156,7 @@ function buildProgram() {
     b.style.width = (100 * (e.end - e.start) / P.duration) + "%";
     b.setAttribute("aria-label", `Jump to element ${k + 1}, ${TYPE[e.type].toLowerCase()}`);
     b.innerHTML = '<span class="fill"></span>';
-    b.addEventListener("click", (ev) => { ev.stopPropagation(); seek(Math.max(0, e.start - 0.8), true); });
+    b.addEventListener("click", (ev) => { if (ev.detail === 0) seek(Math.max(0, e.start - 0.8), true); });
     track.appendChild(b);
     return b;
   });
@@ -180,6 +198,7 @@ function activeAt(t) { return P.elements.findIndex((e) => t >= e.start && t < e.
 function syncTo(t) {
   clearTimers();
   $("hold").classList.remove("on");
+  if (mode === "hold") { beatK = -1; mode = "paused"; }
   committed = P.elements.map((e) => e.end <= t);
   slots.forEach((s, k) => {
     if (committed[k]) fillSlot(k, false);
@@ -227,6 +246,7 @@ function beat(k) {
   beatK = k;
   video.pause();
   $("speed").classList.remove("on");
+  $("hold").textContent = "Judging this element";
   $("hold").classList.add("on");
   renderSpot(k, 1);
   shown = k;
@@ -253,7 +273,7 @@ function finishBeat() {
 
 function tick() {
   requestAnimationFrame(tick);
-  if (!P || mode === "hold") return;
+  if (!P || mode === "hold" || drag) return;
   const t = video.currentTime;
   const d = video.duration || P.duration;
   head.style.left = (100 * t / d) + "%";
@@ -263,7 +283,7 @@ function tick() {
   // Crossed the end of an element during playback: judge it.
   const crossed = P.elements.findIndex((e, j) => !committed[j] && e.end <= t && e.end > lastT - 0.6);
   lastT = t;
-  if (crossed >= 0) { segs[crossed].style.setProperty("--p", 1); beat(crossed); return; }
+  if (crossed >= 0) { segs[crossed].style.setProperty("--p", 1); setPose("hold"); beat(crossed); return; }
 
   segs.forEach((s, j) => s.classList.toggle("now", j === k));
   if (k >= 0) {
@@ -279,6 +299,15 @@ function tick() {
   const rate = k >= 0 || (next && next.start - t < LEAD) ? 1 : FAST;
   if (video.playbackRate !== rate) video.playbackRate = rate;
   $("speed").classList.toggle("on", rate > 1);
+  setPose(k >= 0 ? P.elements[k].type : rate > 1 ? "fast" : "");
+}
+
+let pose = null;
+function setPose(name) {
+  if (name === pose) return;
+  head.classList.remove("jump", "spin", "sequence", "fast", "hold");
+  if (name) head.classList.add(name);
+  pose = name;
 }
 
 function load(i) {
@@ -287,11 +316,12 @@ function load(i) {
   P = programs[i];
   document.querySelectorAll(".prog").forEach((b, j) => b.setAttribute("aria-pressed", j === i));
   video.pause();
+  const t0 = Math.max(0, P.elements[0].start - INTRO);
   video.poster = P.poster;
-  video.src = P.video;
-  video.playbackRate = FAST;
+  video.src = P.video + "#t=" + t0.toFixed(1);
   buildProgram();
-  syncTo(0);
+  syncTo(t0);
+  setPose("");
   mode = "idle";
   if (!userPaused && inView) start();
   else { setIcon($("toggle"), "play", "Play"); }
@@ -314,14 +344,66 @@ function buildPicker() {
   });
 }
 
-track.addEventListener("click", (ev) => {
+/* Timeline: press and drag to scrub; a press without a drag jumps to that point or element. */
+let drag = null;
+function timeAt(x) {
   const r = track.getBoundingClientRect();
   const d = video.duration || P.duration;
-  seek(Math.max(0, Math.min(d - 0.1, (ev.clientX - r.left) / r.width * d)), true);
+  return Math.max(0, Math.min(d - 0.1, (x - r.left) / r.width * d));
+}
+let scrubFrame = 0;
+function scrub(t) {
+  head.style.left = (100 * t / (video.duration || P.duration)) + "%";
+  cancelAnimationFrame(scrubFrame);
+  scrubFrame = requestAnimationFrame(() => {
+    if (video.fastSeek) video.fastSeek(t); else video.currentTime = t;
+    syncTo(t);
+  });
+}
+track.addEventListener("pointerdown", (ev) => {
+  if (ev.button !== 0 || !P) return;
+  drag = { x: ev.clientX, moved: false, resume: mode === "play" || mode === "hold", seg: ev.target.closest(".seg") };
+  track.setPointerCapture(ev.pointerId);
 });
+track.addEventListener("pointermove", (ev) => {
+  if (!drag) return;
+  if (!drag.moved) {
+    if (Math.abs(ev.clientX - drag.x) < 4) return;
+    drag.moved = true;
+    if (mode === "hold") finishBeat();
+    video.pause();
+    mode = "paused";
+    setPose("hold");
+    track.classList.add("dragging");
+  }
+  scrub(timeAt(ev.clientX));
+});
+function endDrag(ev) {
+  if (!drag) return;
+  const d = drag;
+  drag = null;
+  track.classList.remove("dragging");
+  if (d.moved) {
+    const t = timeAt(ev.clientX);
+    video.currentTime = t;
+    syncTo(t);
+    if (d.resume) { userPaused = false; start(); } else { setIcon($("toggle"), "play", "Play"); }
+  } else if (ev.type === "pointerup") {
+    const k = d.seg ? segs.indexOf(d.seg) : -1;
+    seek(k >= 0 ? Math.max(0, P.elements[k].start - 0.8) : timeAt(ev.clientX), true);
+  }
+}
+track.addEventListener("pointerup", endDrag);
+track.addEventListener("pointercancel", endDrag);
 $("toggle").addEventListener("click", () => (mode === "play" || mode === "hold" ? stop(true) : (userPaused = false, start())));
 $("bigPlay").addEventListener("click", () => { userPaused = false; start(); });
 video.addEventListener("click", () => (mode === "play" || mode === "hold" ? stop(true) : (userPaused = false, start())));
+video.addEventListener("waiting", () => { if (mode === "play") { $("hold").textContent = "Loading video"; $("hold").classList.add("on"); } });
+video.addEventListener("playing", () => { if (mode !== "hold") $("hold").classList.remove("on"); $("hold").textContent = "Judging this element"; });
+// If playback stops without anyone asking (a stalled download, a browser hiccup), pick it up again.
+setInterval(() => {
+  if (mode === "play" && video.paused && !video.ended && !video.seeking && !drag && inView && !document.hidden) video.play().catch(() => {});
+}, 1500);
 video.addEventListener("ended", () => { if (mode !== "hold") later(1500, () => nextProgram()); });
 
 new IntersectionObserver((entries) => {

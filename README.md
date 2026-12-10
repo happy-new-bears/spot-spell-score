@@ -1,6 +1,6 @@
 # Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment
 
-[Project page](https://happy-new-bears.github.io/spot-spell-score/) · [Models and exemplars](https://huggingface.co/lemonweed6312/spot-spell-score) · [Features and annotations](https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features)
+[Project page](https://happy-new-bears.github.io/spot-spell-score/) · [Models and exemplars](https://huggingface.co/happy-new-bears/spot-spell-score) · [Features and annotations](https://huggingface.co/datasets/happy-new-bears/spot-spell-score-features)
 
 The pipeline takes pre-extracted visual, optical-flow, and skeleton features as input. **Spot** predicts temporal intervals and three coarse categories: jump, spin, and sequence. **Spell** retrieves exact element names from 205 classes. **Score** predicts execution grades and element scores, then sums element scores into the program Technical Element Score (TES).
 
@@ -24,8 +24,8 @@ Select the PyTorch build for your CUDA environment when training on a GPU. The r
 
 | Resource | Hugging Face repository | Local directory |
 | --- | --- | --- |
-| Checkpoints, exemplar bank, and encoded text prototypes | [lemonweed6312/spot-spell-score](https://huggingface.co/lemonweed6312/spot-spell-score) | `resources/` |
-| Input features, corrected annotations, splits, and exported predictions | [lemonweed6312/spot-spell-score-features](https://huggingface.co/datasets/lemonweed6312/spot-spell-score-features) | `data/` |
+| Checkpoints, exemplar bank, and encoded text prototypes | [happy-new-bears/spot-spell-score](https://huggingface.co/happy-new-bears/spot-spell-score) | `resources/` |
+| Input features, corrected annotations, splits, and exported predictions | [happy-new-bears/spot-spell-score-features](https://huggingface.co/datasets/happy-new-bears/spot-spell-score-features) | `data/` |
 
 Download both repositories:
 

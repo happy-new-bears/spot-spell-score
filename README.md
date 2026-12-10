@@ -220,3 +220,6 @@ score/                    # scoring, training pairs, and exemplar loading
 assets/                   # class descriptions, labels, atom definitions
 ```
 
+## Contact
+
+Han Hu: [hxh347@student.bham.ac.uk](mailto:hxh347@student.bham.ac.uk) · Dongheng Lin: [dxl594@student.bham.ac.uk](mailto:dxl594@student.bham.ac.uk) · Jianbo Jiao: [j.jiao@bham.ac.uk](mailto:j.jiao@bham.ac.uk)

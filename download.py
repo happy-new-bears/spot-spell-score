@@ -5,8 +5,8 @@ from pathlib import Path
 
 from huggingface_hub import snapshot_download
 
-MODEL_REPO = "lemonweed6312/spot-spell-score"
-DATA_REPO = "lemonweed6312/spot-spell-score-features"
+MODEL_REPO = "happy-new-bears/spot-spell-score"
+DATA_REPO = "happy-new-bears/spot-spell-score-features"
 MODEL_REVISION = "a4ce2171cfe933e90d2eb24799c6cb3560a9b674"
 DATA_REVISION = "1d4d21685f6799ee280e2900788629766ae2cd0e"
 ROOT = Path(__file__).resolve().parent
